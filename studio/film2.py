@@ -5,7 +5,7 @@ class Q(http.server.SimpleHTTPRequestHandler):
 s=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory='.'));threading.Thread(target=s.serve_forever,daemon=True).start()
 n=sys.argv[1]
 with sync_playwright() as p:
-    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-proxy-server']);g=b.new_page();g.on('pageerror',lambda e:print('ERR',e));g.goto(f'http://127.0.0.1:{s.server_port}/v{n}.html');print(n,g.evaluate('ready'));D=g.evaluate('DUR')
+    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-proxy-server','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']);g=b.new_page();g.on('pageerror',lambda e:print('ERR',e));g.goto(f'http://127.0.0.1:{s.server_port}/v{n}.html');print(n,g.evaluate('ready'));D=g.evaluate('DUR')
     J=lambda T:base64.b64decode(g.evaluate('T=>frame(T)',T))
     if len(sys.argv)>2:
         I=[cv2.resize(cv2.imdecode(np.frombuffer(J(float(T)),np.uint8),1),(360,640),interpolation=cv2.INTER_AREA) for T in sys.argv[2:]];cv2.imwrite(f'c{n}.jpg',np.hstack(I))
