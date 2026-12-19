@@ -2,7 +2,10 @@
 
 Goal: grow the TikTok account to 5,000 followers. Niche: space and science.
 
-**Main format since 19 Dec (Miguel asked for it): 2-part animated true stories** (v10, v11).
+**Main format since 19 Dec (Miguel asked for it): 2-part true stories in 3D** (v12, v13; flat 2D first drafts were v10, v11).
+3D engine: `gl3d.js` (WebGL toon renderer written from scratch, no libraries: rbox/sphere/cylinder/cone meshes, outlines, blob shadows,
+`person()` 3D characters P3A/P3B with painted faces and poses PZ.*, `probe3()`, `globe()` textured planets with `tex_*.jpg`, `proj()` for 2D labels).
+Scenes draw a 2D background on `x`, then `begin3()`, `camera()`, meshes, then `end3()`, then 2D captions. `film2.py` already starts Chrome with SwiftShader so WebGL works.
 Modelled on a story video Miguel liked: a short true story with a twist, cartoon characters acting it out,
 2–4 word captions popping in one after another (lower third), and Part 1 ending on a cliffhanger, with Part 2 posted
 the same day (midday, then evening). Use real space and engineering stories, for example why Hubble needed glasses,
@@ -56,5 +59,5 @@ Older formats, still fine to mix in now and then:
 | Jump_On_6_Worlds_02 | Tue 22 Dec 10:00 | race |
 | Race_To_The_Moon_04 | Tue 22 Dec 18:00 | race |
 | Longest_Day_03 | Wed 23 Dec 18:00 | race |
-| NASA_Lost_Spaceship_Part1_10 | Sun 20 Dec 12:00 | story part 1 |
-| NASA_Lost_Spaceship_Part2_11 | Sun 20 Dec 20:00 | story part 2 |
+| NASA_Lost_Spaceship_3D_Part1_12 | Sun 20 Dec 12:00 | 3D story part 1 (Mars Climate Orbiter) |
+| NASA_Lost_Spaceship_3D_Part2_13 | Sun 20 Dec 20:00 | 3D story part 2 |
