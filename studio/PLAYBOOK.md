@@ -1,6 +1,18 @@
 # TikTok studio playbook (@sockonhead1)
 
-Goal: grow the TikTok account to 5,000 followers. Niche: space and science, in two formats:
+Goal: grow the TikTok account to 5,000 followers. Niche: space and science.
+
+**Main format since 19 Dec (Miguel asked for it): 2-part animated true stories** (v10, v11).
+Modelled on a story video Miguel liked: a short true story with a twist, cartoon characters acting it out,
+2–4 word captions popping in one after another (lower third), and Part 1 ending on a cliffhanger, with Part 2 posted
+the same day (midday, then evening). Use real space and engineering stories, for example why Hubble needed glasses,
+how Pluto lost planet status, Apollo 13's square filter in a round hole, or the Mir fire. Check every fact against NASA or other primary sources.
+Toolkit: `story.js` (engineer characters ENGA/ENGB, poses PS.*, probe(), rocket(), control room, workshop, planet(),
+capLine() captions, topTitle() 'PART 1' label, endCard()). Scenes are a list [start time, key] in `vNN.js`, as in v10.js/v11.js.
+Music: `snd4.py` (pulse, arp, clock, heartbeat, beep, rumble, glide). Mux with `-af loudnorm=I=-13:TP=-1.5:LRA=9`.
+There is no voiceover yet: no text-to-speech is installed and package installs are off. Captions carry the story.
+
+Older formats, still fine to mix in now and then:
 1. **Science races / what-ifs**: one question hook, real numbers, payoff at the end (v1 to v6).
 2. **"In this town, everyone dances" edits**: trend format with original characters (v7 to v9).
 
@@ -44,3 +56,5 @@ Goal: grow the TikTok account to 5,000 followers. Niche: space and science, in t
 | Jump_On_6_Worlds_02 | Tue 22 Dec 10:00 | race |
 | Race_To_The_Moon_04 | Tue 22 Dec 18:00 | race |
 | Longest_Day_03 | Wed 23 Dec 18:00 | race |
+| NASA_Lost_Spaceship_Part1_10 | Sun 20 Dec 12:00 | story part 1 |
+| NASA_Lost_Spaceship_Part2_11 | Sun 20 Dec 20:00 | story part 2 |
