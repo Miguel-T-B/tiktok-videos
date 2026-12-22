@@ -34,8 +34,26 @@ Music: `snd4.py` (pulse, arp, clock, heartbeat, beep, rumble, glide). Mux with `
 - Keep faces, props and captions out of the TikTok buttons: right 16 %, bottom 25 %, top 8 % of the frame. The caption line must not cover a face.
 - Rockets, probes and planets look as close to the real thing as the engine allows: check a NASA photo first.
 
+
+**3D story toolkit v2 (22 Dec, used for v14-v17; every new story should start here).**
+- `props3d.js`: set dressing (desk, chair, crt, monitorFlat, mug, papers, shelf, crate, plant, wallClock, ceilPanel, cable/sag, rope,
+  windowPane, cart, toolbox, floorStripes), `hubble()` model, `earth3()`, `spaceBg()`, `glow()` billboards, `shot(a,b,q)` camera moves,
+  `post()` grade (vignette, soft-light tint, light beams, dust motes, flash, caption scrim), `sceneAt()`, `hitk()` overshoot keys,
+  `cap2()` captions at y=1300 (above the TikTok buttons) and `title2()` at y=262 (below the top tabs), `partPill()`.
+- `gl3d.js` now has key light colour `Lc`, hemisphere ground light `gnd`, two point lights `pts:[{p,c,r}]`, additive draws (`add:1`),
+  auto blink + breathing on every `person()`, moods grin/shock/think/squint, `pitch` (lean forward), hand props (`prop`, `torch`),
+  outfits `hood` (clean-room suit), `helmet` + `backpack` (astronaut/pilot), `cap`. Old v12/v13 still render the same.
+- `hubble_sets.js` (cleanRoom, controlRoom, warehouse, mirror, nullTool, shuttle stack, orbiter, poses PZ2.*) and `genesis_sets.js`
+  (desert, capsule, parafoil, heli with pilot, trackCam, genesisCraft, gswitch). Reuse the rooms: dress them differently per story.
+- Music: `snd5.py` (Hubble) and `snd6.py` (Genesis) add click, clink, shimmer, rotor, wind, buzz to the snd4 kit.
+- Lessons: keep the camera 2.5 m+ from any person (closer = a wall of head); light faces from the camera side or add a point light;
+  a person in a vehicle needs a see-through canopy; captions must not overlap (cap2 shows each chunk only inside its own times);
+  check every shot as stills before rendering, then fix the 3 weakest.
+- Results so far (19-22 Dec): story parts ~760 views each, the same as the best what-if, and Part 2 kept almost all of Part 1's views.
+  Likes are lower than the dance edits, so end every Part 2 with a strong one-line payoff card.
+
 ## Connected tools (use them when the run has them; carry on without them when it does not)
-- **vidIQ**: 75 credits left on 22 Dec, 150 a month, renews 19 Jan. At most 5 credits a run: one `vidiq_instagram_tiktok_outlier_search`
+- **vidIQ**: about 70 credits left after the 22 Dec evening run (75 minus one outlier search), 150 a month, renews 19 Jan. Outliers on 22 Dec: 3D animated true stories with a voiceover and a concrete number in the first line (Skylab repair, "he drilled a hole in the train") are breaking out at 50-90x their median. At most 5 credits a run: one `vidiq_instagram_tiktok_outlier_search`
   (space story shorts) to see which hooks are breaking out now. Copy the pattern, never the video. Paid voice, music and AI clips need Miguel's yes first.
 - **Firecrawl / Parallel Search**: fact checks on nasa.gov, esa.int and other primary sources.
 - The workspace cannot download from mcp.vidiq.com or huggingface.co, so vidIQ sounds and clips cannot go into a video for now. Use `snd*.py`.

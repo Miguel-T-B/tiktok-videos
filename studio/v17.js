@@ -1,0 +1,52 @@
+// The spaceship NASA tried to catch, Part 2 (voice vo17.wav, captions vo17.json)
+const DUR=34.0;
+const S=[[0,'impact'],[1.43,'speed'],[3.91,'buried'],[5.84,'why'],[6.87,'switches'],[11.27,'four'],[13.81,'flip'],[16.06,'drawings'],[19.49,'nofeel'],[21.48,'nosignal'],[23.8,'wreck'],[26.04,'foil'],[27.69,'secrets'],[30.8,'end']];
+let CAP=[];
+const POS=[[-.75,0,.45],[.75,0,.45],[-.75,0,-.75],[.75,0,-.75]];
+function board(T,o){bg2('#0c1a14','#050b08');begin3({amb:[.42,.46,.44],L:[-.3,.8,.6],Lc:[1.05,1.05,1],gnd:[.15,.2,.18],pts:[{p:[0,2.5,1.5],c:[.4,.5,.45],r:5}]});o.cam();
+ grp(()=>{T3(0,-.08,0);D(rbox(3.4,.16,2.6,.04),{c:'#1f6b45',ol:.02,t:texOnce('pcb',512,384,(q)=>{q.fillStyle='#1f6b45';q.fillRect(0,0,512,384);q.strokeStyle='#c9a227';q.lineWidth=5;for(let i=0;i<14;i++){q.beginPath();q.moveTo(rnd(i)*512,0);q.lineTo(rnd(i)*512,rnd(i*3)*384);q.lineTo(rnd(i*5)*512,rnd(i*3)*384);q.stroke()}for(let i=0;i<30;i++){q.fillStyle='#c9a227';q.beginPath();q.arc(rnd(i*7)*512,rnd(i*9)*384,6,0,TAU);q.fill()}})})});
+ for(let i=0;i<6;i++)box([-1.3+i*.5,.08,1.05],[.3,.14,.2],'#222',{ol:.01});box([1.2,.15,-.1],[.5,.3,.5],'#2b2d3a');
+ POS.forEach((p,i)=>grp(()=>{T3(p[0],.62,p[2]);SC(.5);gswitch({flip:o.flip?o.flip(i):0,push:o.push?o.push(i):0})}));
+ if(o.lit)POS.forEach((p,i)=>{const a=o.lit(i);if(a>0)glow([p[0],.7,p[2]+.2],1.0*a,'#7dffb0',a)});end3();post({vig:.55})}
+function chuteIcon(X,Y,s,open,crossed){x.save();x.translate(X,Y);x.scale(s,s);x.lineWidth=8;x.strokeStyle=INK;const r=lp(20,90,open);fillO(()=>{x.arc(0,-40,r,PI,TAU);x.closePath()},'#ff7a1a',8);for(const sx of[-1,0,1])line2([sx*r,-40,0,40],4,'#333',3);fillO(()=>x.roundRect(-22,40,44,34,8),'#d5dae2',7);
+ if(crossed){line2([-110,-130,110,90],18,'#ff3b3b',10);line2([110,-130,-110,90],18,'#ff3b3b',10)}x.restore()}
+function drawScene(T){const{k,u,d,q}=sceneAt(S,T,DUR);x.setTransform(1,0,0,1,0,0);
+ if(k=='impact'){const hitT=.45,after=u>hitT;desert(T,{cam:()=>shot({e:[2.6,1.2,6],t:[0,1.2,0],f:44},{e:[2.4,1.1,5.4],t:[0,.9,0],f:44},q,{shake:after?.18*Math.exp(-(u-hitT)*3):.01,T}),extra:()=>{
+   const yy=after?.05:lp(9,.3,u/hitT);grp(()=>{T3(0,yy,0);RZ(after?.35:T*6);capsule({T,mood:after?'dizzy':'scared'})});
+   if(after){const kk=cl((u-hitT)/1.0);for(let i=0;i<22;i++){const a=rnd(i)*TAU,sp=.5+rnd(i*3);BALL([Math.cos(a)*kk*2.6*sp,.2+kk*(1.2+rnd(i*5)*1.6),Math.sin(a)*kk*1.4*sp],.4+kk*.6,{c:i%3?'#e2c9a2':'#cdb18a',ol:.015})}}}});end3();post({vig:.4,flash:after&&u<hitT+.1?.8:0})}
+ if(k=='speed'){desert(T,{cam:()=>shot({e:[-5,3,10],t:[0,1.5,0],f:46},{e:[-4,2.8,9],t:[0,1.6,0],f:46},q),extra:()=>{for(let i=0;i<20;i++){const a=rnd(i)*TAU;BALL([Math.cos(a)*(2+rnd(i)*1.5),1+rnd(i*3)*2.2+u*.2,Math.sin(a)*1.2],1+rnd(i*5)*.6,{c:'#e2c9a2',a:.85,ol:.01})}grp(()=>{T3(-3.5,6,-5);RY(.6);heli({T,c:'#d63a3a'})})}});end3();post({vig:.4,scrim:.2});
+  const v=lp(0,193,out(cl(u/1.2)));x.setTransform(1,0,0,1,0,0);x.save();x.translate(540,820);circ(0,0,190,'#14151a',12);x.lineWidth=26;x.strokeStyle='#3a3d46';x.beginPath();x.arc(0,0,150,PI*.8,PI*2.2);x.stroke();x.strokeStyle='#ff3b3b';x.beginPath();x.arc(0,0,150,PI*1.8,PI*2.2);x.stroke();const a=lp(PI*.8,PI*2.2,v/220);line2([0,0,Math.cos(a)*135,Math.sin(a)*135],14,YE,8);circ(0,0,18,YE,6);txt(Math.round(v)+' MPH',0,120,64,IV,{st:12});x.restore()}
+ if(k=='buried'){desert(T,{cam:()=>shot({e:[2.8,1.9,3.8],t:[0,.2,0],f:40},{e:[2.3,1.7,3.1],t:[0,.2,0],f:38},q),extra:()=>{grp(()=>{T3(0,-.4,0);RZ(.5);RX(.2);capsule({T,mood:'dizzy'})});for(let i=0;i<10;i++){const a=i/10*TAU;BALL([Math.cos(a)*1.1,-.05,Math.sin(a)*.9],.2+rnd(i)*.1,{c:'#c7a678',ol:.012})}
+   grp(()=>{T3(-1.4,0,-2.6+u*.3);RY(.5);person(C3.inv2,{...PZ2.shock(T),fl:[0,.05*Math.max(0,Math.sin(T*6)),.1*Math.sin(T*6)],fr:[0,.05*Math.max(0,-Math.sin(T*6)),-.1*Math.sin(T*6)]},T)})}});end3();post({vig:.4})}
+ if(k=='why'){cleanRoom(T,{cam:()=>shot({e:[1.8,2.2,3.8],t:[0,1.2,-.6],f:42},{e:[1.4,2.0,3.2],t:[0,1.2,-.6],f:40},q),extra:()=>{desk([0,0,-.6],2.2,1.2,'#9aa3b0');grp(()=>{T3(0,.9,-.6);SC(1,.6,1);RZ(.3);capsule({T,mood:'dizzy'})});
+   grp(()=>{T3(-1.5,0,-.1);RY(.8);person(C3.inv,{...PZ2.wait(T),mood:'think',hr:[-.05,.3,.25]},T)});grp(()=>{T3(1.5,0,0);RY(-.8);person(C3.inv2,{...PZ2.wait(T,1),mood:'squint'},T)})}});end3();post({vig:.35})}
+ if(k=='switches'){const push=i=>hitk(u,1.3+i*.05,.2,.2);board(T,{cam:()=>shot({e:[.3,3.4,4.6],t:[0,.4,-.1],f:42},{e:[.2,3.1,4.0],t:[0,.4,-.1],f:40},q),push});
+  if(u>.9&&u<2.6){x.setTransform(1,0,0,1,0,0);const s=back((u-.9)/.3);x.save();x.translate(540,520);x.scale(s,s);line2([0,80,0,-60],26,'#ff7a1a',12);fillO(()=>{x.moveTo(-50,-40);x.lineTo(0,-110);x.lineTo(50,-40);x.closePath()},'#ff7a1a',10);txt('SLOWING',0,150,64,IV,{st:12});x.restore()}
+  if(u>2.9){const s=back((u-2.9)/.35);chuteIcon(540,560,s*1.6,cl((u-3)/.4),false)}}
+ if(k=='four'){const lit=i=>cl((u-.15-i*.35)/.2);board(T,{cam:()=>shot({e:[-1.2,3.2,4.2],t:[0,.4,-.1],f:42},{e:[1.2,3.2,4.2],t:[0,.4,-.1],f:42},q),lit});
+  if(u>1.25){x.setTransform(1,0,0,1,0,0);for(const i of[2,3]){const p=proj([POS[i][0],1.15,POS[i][2]]);txt('BACKUP',p[0],p[1],48,YE,{st:12,s:back((u-1.25-(i-2)*.15)/.3)})}}}
+ if(k=='flip'){const flip=i=>cl(hitk(u,.5+i*.12,.35,.12));board(T,{cam:()=>shot({e:[.2,2.8,4.2],t:[0,.5,-.1],f:42},{e:[.1,2.5,3.6],t:[0,.55,-.1],f:40},q),flip});
+  if(u>1.3){x.setTransform(1,0,0,1,0,0);const s=back((u-1.3)/.3);x.save();x.translate(540,560);x.scale(s,s);line2([-70,-70,70,70],22,'#ff3b3b',10);line2([70,-70,-70,70],22,'#ff3b3b',10);x.restore()}}
+ if(k=='drawings'){cleanRoom(T,{cam:()=>shot({e:[.6,2.3,2.6],t:[0,1.0,-.4],f:42},{e:[.4,2.1,2.1],t:[0,1.0,-.4],f:40},q),extra:()=>{desk([0,0,-.4],2,1,'#8a6a4a');
+   grp(()=>{T3(0,.79,-.35);RX(-PI/2);SC(1.3,.9,1);D(QUAD,{t:texOnce('blueprint',512,360,(qq)=>{qq.fillStyle='#1c4a9e';qq.fillRect(0,0,512,360);qq.strokeStyle='rgba(255,255,255,.25)';qq.lineWidth=1;for(let i=0;i<=512;i+=24){qq.beginPath();qq.moveTo(i,0);qq.lineTo(i,360);qq.stroke()}for(let j=0;j<=360;j+=24){qq.beginPath();qq.moveTo(0,j);qq.lineTo(512,j);qq.stroke()}
+    qq.strokeStyle='#fff';qq.lineWidth=4;qq.strokeRect(20,20,472,320);for(const[cx,cy]of[[170,180],[340,180]]){qq.strokeRect(cx-40,cy-70,80,140);qq.beginPath();qq.moveTo(cx-14,cy+70);qq.lineTo(cx-14,cy+100);qq.lineTo(cx+14,cy+100);qq.lineTo(cx+14,cy+70);qq.stroke();qq.beginPath();qq.moveTo(cx,cy-40);qq.lineTo(cx,cy+40);qq.moveTo(cx-20,cy+15);qq.lineTo(cx,cy+40);qq.lineTo(cx+20,cy+15);qq.stroke()}
+    qq.fillStyle='#fff';qq.font='24px A';qq.fillText('G-SWITCH ASSEMBLY',40,52);qq.fillText('REV B',400,330)}),toon:0,e:.35,two:1})});
+   papers([.8,.78,-.6],3,.4);mug([-.8,.78,-.2],'#e85a4f');grp(()=>{T3(-.9,0,.6);RY(.5);person(P3A,u>1.4?{...PZ2.point(T),mood:'shock'}:{...PZ2.wait(T),mood:'think',pitch:.2},T)})}});end3();post({vig:.35});
+  if(u>1.4){const p=proj([-.17,.8,-.35]),s=back((u-1.4)/.3);x.setTransform(1,0,0,1,0,0);x.lineWidth=12;x.strokeStyle='#ff3b3b';x.beginPath();x.ellipse(p[0],p[1],120*s,90*s,0,0,TAU);x.stroke()}}
+ if(k=='nofeel'){board(T,{cam:()=>shot({e:[.1,2.5,3.6],t:[0,.55,-.1],f:40},{e:[.05,2.3,3.2],t:[0,.55,-.1],f:38},q),flip:()=>1,push:()=>0});x.setTransform(1,0,0,1,0,0);
+  const s=back(u/.3);x.save();x.translate(540,470);x.scale(s,s);line2([0,80,0,-60],26,'#ff7a1a',12);fillO(()=>{x.moveTo(-50,-40);x.lineTo(0,-110);x.lineTo(50,-40);x.closePath()},'#ff7a1a',10);x.restore();if(u>.9)txt('...',540,1120,140,IV,{st:16,s:back((u-.9)/.3)})}
+ if(k=='nosignal'){bg2('#2c66c4','#a9cdf2');begin3({amb:[.55,.55,.62],L:[.5,.8,.4],Lc:[1.1,1.02,.92]});shot({e:[0,0,5.2],t:[0,0,0],f:42},{e:[0,0,4.6],t:[0,0,0],f:40},q,{shake:.02,T});
+  for(let i=0;i<30;i++){const yy=((rnd(i)*8-T*14)%8+8)%8-4;bone([(rnd(i*3)-.5)*6,yy,-2-rnd(i*5)*3],[(rnd(i*3)-.5)*6,yy+1.2,-2-rnd(i*5)*3],.02,{c:'#ffffff',a:.6,toon:0})}
+  grp(()=>{RZ(T*3);RX(.4);capsule({T,mood:'scared'})});const bl=Math.sin(T*14)>0;if(bl)glow([0,.55,.2],.5,'#ff3b3b',1);end3();post({vig:.4,scrim:.2});chuteIcon(540,560,1.3,.2,u>.7)}
+ if(k=='wreck'||k=='foil'){const F=k=='foil';cleanRoom(T,{cam:()=>F?shot({e:[-.9,1.8,1.5],t:[-.25,1.4,-1.2],f:40},{e:[-.8,1.75,1.1],t:[-.25,1.4,-1.2],f:38},q):shot({e:[1.6,2.4,3.6],t:[0,1.1,-.6],f:42},{e:[1.2,2.2,3.0],t:[0,1.1,-.6],f:40},q),extra:()=>{desk([0,0,-.6],2.2,1.2,'#9aa3b0');grp(()=>{T3(0,.85,-.6);SC(1,.55,1);RZ(.25);capsule({T,face:0})});for(let i=0;i<6;i++)box([-.8+i*.3,.8,-.15],[.12,.03,.12],i%2?'#d8dde4':'#9aa3b0',{ry:i,ol:.006});
+   const prop=()=>{grp(()=>{T3(0,.12,.06);RX(PI/2);SC(.22,.02,.22);D(CYL,{c:'#ffcc33',e:.5,toon:0,ol:.01})});const a=cl((u-.75)/.25);if(F&&a>0)glow([0,.12,.12],.8*a*(1+.15*Math.sin(T*8)),'#fff1a8',a)};
+   grp(()=>{T3(-.45,0,-1.35);RY(.15);person(C3.tech,F?{...PZ2.hold(T,0,prop),mood:'grin'}:{...PZ2.torch(T,0,-.3),pitch:.25},T)});grp(()=>{T3(.8,0,-1.3);RY(-.3);person(C3.tech2,F?PZ2.cheer(T,1):{...PZ2.wait(T,1),pitch:.2,mood:'think'},T)});
+   }});end3();post({vig:.35})}
+ if(k=='secrets'){controlRoom(T,{scr:screenTexC('sun',1024,640,(qq,W,H)=>{qq.fillStyle='#120a04';qq.fillRect(0,0,W,H);const g=qq.createRadialGradient(330,320,40,330,320,230);g.addColorStop(0,'#fff6c8');g.addColorStop(.5,'#ffb13b');g.addColorStop(1,'rgba(255,90,20,0)');qq.fillStyle=g;qq.beginPath();qq.arc(330,320,230,0,TAU);qq.fill();
+   for(let i=0;i<6;i++){const h=60+((i*53+Math.floor(T*4)*17)%140);qq.fillStyle=['#58f29a','#ffd23f','#39e6ff'][i%3];qq.fillRect(620+i*60,520-h,40,h)}qq.fillStyle='#fff';qq.font='44px A';qq.fillText('SOLAR WIND ATOMS',600,90)}),scrGlow:[1,.65,.3],
+  cam:()=>shot({e:[0,3.2,1.6],t:[0,3.3,-3.3],f:44},{e:[0,3.0,6.6],t:[0,2.5,-2],f:46},ez(cl(u/d))),people:()=>{for(let i=0;i<6;i++){const xx=-2.5+i*1,zz=(i%2?2.7:1.4);grp(()=>{T3(xx,i%2?.25:0,zz);RY(PI+(rnd(i*3)-.5)*.5);person(i%2?C3.tech:crowdCh(i),PZ2.cheer(T,i),T)})}}});end3();post({vig:.5})}
+ if(k=='end'){desert(T,{sky1:'#f08a4b',sky2:'#ffd9a0',light:{Lc:[1.15,.9,.7],amb:[.6,.5,.48]},cam:()=>shot({e:[0,1.2,4.2],t:[0,.6,0],f:42},{e:[0,1.1,3.7],t:[0,.6,0],f:40},q),extra:()=>{grp(()=>{T3(0,.35,0);RY(.3);capsule({T,mood:'happy'})});for(const s of[-1,1])grp(()=>{T3(s*.9,0,.2);SC(.5);gswitch({flip:1})})}});end3();post({vig:.45});const uu=u;
+  txt('4 SWITCHES',540,600,170,YE,{st:26,s:back(uu/.3),max:960});txt('ALL INSTALLED UPSIDE DOWN',540,720,70,IV,{st:14,s:back((uu-.2)/.3),max:960});txt('FOLLOW FOR MORE SPACE STORIES',540,1300,58,IV,{st:13,s:back((uu-.5)/.3),max:900})}
+}
+function draw(T){drawScene(T);cutFlash(S,T);if(T<30.8){cap2(CAP,T);title2('THE SPACESHIP NASA TRIED TO CATCH','PART 2')}}
+window.ready=load(['tex_earth.jpg']).then(async()=>{mkTex();mkTexG();CAP=await (await fetch('vo17.json')).json();return 'ok'});

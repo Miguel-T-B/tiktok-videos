@@ -1,0 +1,38 @@
+// The spaceship NASA tried to catch, Part 1 (voice vo16.wav, captions vo16.json)
+const DUR=29.8;
+const S=[[0,'hook'],[2.11,'pilot'],[3.97,'space'],[6.77,'tiles'],[8.85,'fragile'],[10.79,'plan'],[12.39,'chute'],[16.14,'entry'],[19.77,'utah'],[21.15,'cam'],[22.15,'cheer'],[23.26,'helis'],[26.29,'tumble']];
+let CAP=[];
+const PILOT={skin:'#e8b892',shirt:'#56653f',pants:'#4a5636',shoe:'#1c1d24',helmet:1,seed:21},PILOT2={skin:'#7a4c33',shirt:'#3d4f6e',pants:'#34425c',shoe:'#1c1d24',helmet:1,seed:23};
+function particles(T,from,to,n=50){x.setTransform(1,0,0,1,0,0);x.globalCompositeOperation='lighter';for(let i=0;i<n;i++){const k=(T*.7+rnd(i))%1,px=lp(from[0],to[0],k)+(rnd(i*3)-.5)*260*(1-k*.6),py=lp(from[1],to[1],k)+(rnd(i*5)-.5)*260*(1-k*.6);x.fillStyle=`rgba(255,${200+rnd(i)*55|0},120,${.5*(1-k)+.2})`;x.beginPath();x.arc(px,py,2+rnd(i*7)*3,0,TAU);x.fill()}x.globalCompositeOperation='source-over'}
+function drawScene(T){const{k,u,d,q}=sceneAt(S,T,DUR);x.setTransform(1,0,0,1,0,0);
+ if(k=='hook'){desert(T,{cam:()=>shot({e:[-4.5,6.2,7.5],t:[0,6.6,-1],f:46},{e:[-3.6,6.3,6.2],t:[.3,6.7,-1],f:44},q),extra:()=>{
+   grp(()=>{T3(1.1,6.2+.1*Math.sin(T*2),-1.2);RY(.3);RZ(.08*Math.sin(T*2.2));parafoil({T});capsule({T,mood:'happy'})});grp(()=>{T3(-.4,7.4,-6.8+u*.9);RY(.1);RX(.12);heli({T,c:'#d63a3a'})})}});end3();post({vig:.35,scrim:.2})}
+ if(k=='pilot'){desert(T,{sky1:'#4f8fe0',cam:()=>shot({e:[1.1,7.6,-2.2],t:[-.3,7.3,-4.8],f:40},{e:[.9,7.55,-2.6],t:[-.3,7.3,-4.8],f:38},q,{shake:.01,T}),extra:()=>{grp(()=>{T3(-.4,7.4,-5.2);RY(.25);heli({T,c:'#d63a3a',pilot:()=>person(PILOT,{hl:[.15,-.1,.35],hr:[-.1,.18,.4],mood:'grin',yaw2:.2*Math.sin(T*1.2)},T)})})}});end3();post({vig:.4,scrim:.2})}
+ if(k=='space'||k=='tiles'){const CU=k=='tiles';spaceBg(13,T);begin3({amb:[.28,.3,.4],L:[-.8,.4,.4],Lc:[1.15,1.05,.9],rim:[1,.8,.5]});
+  if(CU)shot({e:[-.9,1.9,1.6],t:[0,.95,0],f:38},{e:[-.7,1.75,1.3],t:[0,.95,0],f:36},q);else shot({e:[2.6,1.6,5.4],t:[-.6,.4,0],f:44},{e:[2.0,1.3,4.6],t:[-.6,.5,0],f:42},q);
+  sunBall([-9,4,-6],1.2);grp(()=>{RY(.4+T*.03);RZ(.25);genesisCraft({T,tiles:1,mood:'happy'})});end3();
+  const sp=proj([-9,4,-6]),tg=proj([0,.95,0]);particles(T,sp,tg,CU?90:60);post({vig:.45});
+  if(!CU&&u>1.4){x.setTransform(1,0,0,1,0,0);txt('2+ YEARS',540,560,120,YE,{st:18,s:back((u-1.4)/.3)})}}
+ if(k=='fragile'){desert(T,{cam:()=>shot({e:[1.8,1.2,3.4],t:[0,.5,0],f:40},{e:[1.3,1.0,2.8],t:[0,.45,0],f:38},q,{shake:u>.55&&u<.9?.04:0,T}),extra:()=>{const fall=cl(u/.55),yy=lp(3.5,.28,fall*fall);grp(()=>{T3(0,yy,0);RZ(u>.55?.15*Math.exp(-(u-.55)*4)*Math.sin(u*30):0);capsule({T,mood:u>.55?'shock':'happy'})});
+   if(u>.55)for(let i=0;i<10;i++){const kk=cl((u-.55)/1.2),a=i/10*TAU;BALL([Math.cos(a)*kk*1.4,.15+kk*.4,Math.sin(a)*kk*1.4],.18*(1-kk)+.05,{c:'#d9c3a0',ol:.01})}}});end3();post({vig:.45});
+  if(u>.6){const c=proj([0,.6,.6]);x.setTransform(1,0,0,1,0,0);x.strokeStyle=INK;x.lineWidth=7;x.beginPath();x.moveTo(c[0]-10,c[1]-80);x.lineTo(c[0]+20,c[1]-30);x.lineTo(c[0]-15,c[1]+10);x.lineTo(c[0]+25,c[1]+60);x.stroke()}}
+ if(k=='plan'){cleanRoom(T,{cam:()=>shot({e:[1.2,1.9,3.6],t:[0,1.8,-1.5],f:42},{e:[.8,1.85,3.0],t:[0,1.8,-1.5],f:40},q),extra:()=>{grp(()=>{T3(0,2.0,-2.2);D(rbox(3.0,1.8,.08,.03),{c:'#f6f7f9',ol:.025});T3(0,0,.05);SC(2.8,1.6,1);D(QUAD,{t:texOnce('planwb',512,300,(qq)=>{qq.fillStyle='#fbfcfd';qq.fillRect(0,0,512,300);qq.strokeStyle='#1d4ed8';qq.lineWidth=5;qq.lineCap='round';
+    qq.beginPath();qq.ellipse(160,90,60,22,0,0,TAU);qq.moveTo(220,90);qq.lineTo(300,80);qq.stroke();qq.beginPath();qq.moveTo(150,112);qq.lineTo(260,170);qq.stroke();qq.strokeStyle='#d62828';qq.beginPath();qq.arc(330,140,50,PI,TAU);qq.stroke();qq.beginPath();qq.moveTo(282,140);qq.lineTo(330,215);qq.lineTo(378,140);qq.stroke();qq.fillStyle='#555';qq.beginPath();qq.moveTo(310,215);qq.lineTo(350,215);qq.lineTo(340,240);qq.lineTo(320,240);qq.fill();
+    qq.fillStyle='#1d4ed8';qq.font='34px A';qq.fillText('CATCH IT!',360,60);qq.strokeStyle='#d62828';qq.beginPath();qq.moveTo(265,172);qq.quadraticCurveTo(300,200,318,214);qq.stroke()}),toon:0,e:.3})});
+   grp(()=>{T3(-1.4,0,-.6);RY(.5);person(P3A,PZ2.point(T),T)});grp(()=>{T3(1.5,0,-.4);RY(-.6);person(P3B,u>.6?PZ2.shock(T):PZ2.wait(T),T)})}});end3();post({vig:.35})}
+ if(k=='chute'){const op=hitk(u,.1,.5,.15),hk=ez(cl((u-1.2)/1.6)),grab=u>2.8;desert(T,{cam:()=>shot({e:[-6.5,8.6,12],t:[-.3,9.2,-1],f:48},{e:[-5.6,8.2,10.8],t:[-.3,8.8,-1],f:46},q),extra:()=>{const cy=8.2-u*.45;
+   grp(()=>{T3(0,cy,0);RZ(.05*Math.sin(T*2));if(op>0)grp(()=>{SC(Math.max(.05,Math.min(op,1.1)),Math.max(.05,Math.min(op,1.1)),Math.max(.05,Math.min(op,1.1)));parafoil({T})});capsule({T,mood:grab?'joy':'happy'})});
+   grp(()=>{T3(lp(-8,0,hk),cy+lp(5.4,4.5,hk),lp(-4,-3.3,hk));RY(lp(1.2,0,hk));heli({T,c:'#d63a3a',pilot:()=>person(PILOT,{hl:[.15,-.1,.35],hr:[-.1,.18,.4],mood:'grin'},T)})})}});end3();post({vig:.35,scrim:.2})}
+ if(k=='entry'){bg2('#0f1e4a','#6f8fd0');begin3({amb:[.5,.5,.6],L:[.5,.8,.4],Lc:[1.1,1.0,.9]});const pp=[lp(-6,3,q),lp(10,2,q),-6];shot({e:[0,-1,8],t:[0,3,-4],f:46},{e:[0,-1,8],t:[.5,2.5,-4],f:46},q,{shake:.03,T});
+  for(let i=0;i<26;i++){const kk=i/26;BALL([pp[0]-kk*7,pp[1]+kk*6.5,pp[2]],.7*(1-kk)+.08,{c:i<4?'#fff3c4':'#ffb35c',e:1,toon:0,a:1-kk})}
+  grp(()=>{T3(...pp);RZ(.5);capsule({T,mood:'shock'})});glow(pp,5,'#ffb347',.9);glow(pp,2.2,'#fff3c4',1);end3();post({vig:.4})}
+ if(k=='utah'){desert(T,{cam:()=>shot({e:[0,1.6,10],t:[0,3,-10],f:48},{e:[0,1.5,9],t:[0,3.4,-10],f:48},q),extra:()=>{const pp=[lp(-12,-6,q),lp(22,16,q),-40];for(let i=0;i<30;i++){const kk=i/30;BALL([pp[0]-kk*9,pp[1]+kk*8,pp[2]],1.2*(1-kk)+.2,{c:'#ffffff',a:.55*(1-kk),toon:0})}glow(pp,4,'#ffd27a',1);for(let i=0;i<3;i++)grp(()=>{T3(-3+i*3.2,0,-2-i*2);trackCam([0,0,0],.4,.9)})}});end3();post({vig:.35})}
+ if(k=='cam'){desert(T,{cam:()=>shot({e:[1.2,1.4,1.6],t:[0,1.3,0],f:38},{e:[1.0,1.4,1.3],t:[0,1.35,0],f:36},q),extra:()=>{trackCam([0,0,0],-.4+q*.25,.7+q*.15);grp(()=>{T3(-.9,0,.4);RY(.8);person(crowdCh(2),PZ2.lookUp(T),T)})}});end3();post({vig:.35})}
+ if(k=='cheer'){controlRoom(T,{scr:screenTexC('dot',1024,640,(qq,W,H)=>{const g=qq.createLinearGradient(0,0,0,H);g.addColorStop(0,'#3d78c9');g.addColorStop(1,'#cde2f7');qq.fillStyle=g;qq.fillRect(0,0,W,H);const r=qq.createRadialGradient(560,250,0,560,250,70);r.addColorStop(0,'#fff');r.addColorStop(1,'rgba(255,220,150,0)');qq.fillStyle=r;qq.fillRect(0,0,W,H);qq.strokeStyle='#ff3b3b';qq.lineWidth=6;qq.strokeRect(500,190,120,120)}),scrGlow:[.6,.7,1],
+  cam:()=>shot({e:[1.4,3.2,7.6],t:[0,2.4,-2],f:46},{e:[.9,3.0,6.8],t:[0,2.4,-2],f:44},q),people:()=>{for(let i=0;i<7;i++){const xx=-3+i*1,zz=(i%2?2.7:1.4);grp(()=>{T3(xx,i%2?.25:0,zz);RY(PI+(rnd(i*3)-.5)*.5);person(crowdCh(i),PZ2.cheer(T,i),T)})}}});end3();post({vig:.5})}
+ if(k=='helis'){desert(T,{cam:()=>shot({e:[3.5,5.8,7],t:[0,7,-4],f:46},{e:[2.8,5.6,6],t:[0,7.5,-4],f:44},q),extra:()=>{grp(()=>{T3(-1.8+u*.4,6.4,-4+u*.5);RY(.4);heli({T,c:'#d63a3a'})});grp(()=>{T3(2.2,7.6,-8+u*.6);RY(-.3);heli({T,c:'#2f6fd6'})})}});end3();post({vig:.4,scrim:.2})}
+ if(k=='tumble'){const uu=T-26.29;desert(T,{sky1:'#3f7fd6',cam:()=>shot({e:[0,7,6],t:[0,9,0],f:44},{e:[0,6.6,5],t:[0,8.4,0],f:42},ez(cl(uu/3.4)),{shake:.03,T}),extra:()=>{grp(()=>{T3(0,lp(10.4,8.6,cl(uu/3.4)),0);RZ(T*7);RX(T*4);capsule({T,mood:'scared'})})}});end3();post({vig:.5,scrim:.2});
+  if(T>28.15){x.fillStyle=`rgba(0,0,0,${cl((T-28.15)/.3)*.7})`;x.fillRect(0,0,1080,1920);partPill(T,28.2,'PART 2 TONIGHT')}}
+}
+function draw(T){drawScene(T);cutFlash(S,T);cap2(CAP,T);title2('THE SPACESHIP NASA TRIED TO CATCH','PART 1')}
+window.ready=load(['tex_earth.jpg']).then(async()=>{mkTex();mkTexG();CAP=await (await fetch('vo16.json')).json();return 'ok'});
