@@ -106,3 +106,5 @@ Older formats, still fine to mix in now and then:
 | NASA_Lost_Spaceship_3D_Part2_13 | Sun 20 Dec 20:00 | 3D story part 2 |
 | Hubble_Blurry_Part1_14 | Wed 23 Dec 12:00 | 3D story part 1 (Hubble mirror flaw), voiced |
 | Hubble_Blurry_Part2_15 | Wed 23 Dec 20:00 | 3D story part 2 (3 washers) |
+| Genesis_Catch_Part1_16 | Thu 24 Dec 12:00 | 3D story part 1 (Genesis capsule, stunt pilots), voiced |
+| Genesis_Catch_Part2_17 | Thu 24 Dec 20:00 | 3D story part 2 (4 upside-down switches) |
