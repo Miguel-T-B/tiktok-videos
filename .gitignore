@@ -1,0 +1,8 @@
+# render byproducts (finished videos live in videos/)
+studio/c*.jpg
+studio/sheet*.jpg
+studio/silent*.mp4
+studio/tmp*.mp4
+studio/*.log
+studio/*.wav
+studio/*.mp4
