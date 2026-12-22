@@ -86,3 +86,5 @@ Older formats, still fine to mix in now and then:
 | Longest_Day_03 | Wed 23 Dec 18:00 | race |
 | NASA_Lost_Spaceship_3D_Part1_12 | Sun 20 Dec 12:00 | 3D story part 1 (Mars Climate Orbiter) |
 | NASA_Lost_Spaceship_3D_Part2_13 | Sun 20 Dec 20:00 | 3D story part 2 |
+| Hubble_Blurry_Part1_14 | Wed 23 Dec 12:00 | 3D story part 1 (Hubble mirror flaw), voiced |
+| Hubble_Blurry_Part2_15 | Wed 23 Dec 20:00 | 3D story part 2 (3 washers) |
