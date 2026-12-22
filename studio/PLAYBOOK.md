@@ -13,7 +13,32 @@ how Pluto lost planet status, Apollo 13's square filter in a round hole, or the 
 Toolkit: `story.js` (engineer characters ENGA/ENGB, poses PS.*, probe(), rocket(), control room, workshop, planet(),
 capLine() captions, topTitle() 'PART 1' label, endCard()). Scenes are a list [start time, key] in `vNN.js`, as in v10.js/v11.js.
 Music: `snd4.py` (pulse, arp, clock, heartbeat, beep, rumble, glide). Mux with `-af loudnorm=I=-13:TP=-1.5:LRA=9`.
-There is no voiceover yet: no text-to-speech is installed and package installs are off. Captions carry the story.
+
+**Voiceover (since 22 Dec, every story video has one).** Free and unlimited, runs here: `say.py` (Kokoro voice).
+1. `pip install --break-system-packages kokoro-onnx soundfile`
+2. Write the script in `linesN.txt`: one short sentence per line, `|` between captions, `^word^` for a yellow word.
+3. `python3 say.py linesN.txt voN.wav` (default voice `am_michael`; keep the same voice on every story, it is the channel's narrator).
+   It prints the length and writes `voN.json`, which is the CAP array for `capLine()`. Do this BEFORE the scenes:
+   the voice sets DUR and every scene change, so the picture changes on the word it shows.
+4. Mix the voice on top and duck the music under it:
+   `ffmpeg -i silentN.mp4 -i voN.wav -i vN.wav -filter_complex "[1:a]apad,asplit[v][k];[2:a]volume=0.5[m];[m][k]sidechaincompress=threshold=0.03:ratio=6:release=300[d];[v][d]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-13:TP=-1.5:LRA=9[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart Name_NN.mp4`
+
+**Look and story upgrades (from the cartoon-3d-short plugin; read its STORYTELLING.md and bible/ files if the skill is installed).**
+- Hook = the absurd fact in one line, with a number. No date or background before it.
+- One sentence = one shot, and each beat bigger than the last. Join beats with "so" and "but", never "and then".
+- Do not say what the picture already shows. End Part 1 mid-action.
+- Nobody is ever frozen: everyone breathes, blinks and looks around. Eyes move first, then the head, then the body.
+- Fill the sets. v12/v13 looked empty: add 6 to 10 props per set (lamps, cables, mugs, papers, shelves, windows), a clear
+  foreground, middle and background, and a light with a visible direction.
+- Vary the camera: wide, medium, close-up and an insert of the key object, each with a slow move. Never the same framing twice in a row.
+- Keep faces, props and captions out of the TikTok buttons: right 16 %, bottom 25 %, top 8 % of the frame. The caption line must not cover a face.
+- Rockets, probes and planets look as close to the real thing as the engine allows: check a NASA photo first.
+
+## Connected tools (use them when the run has them; carry on without them when it does not)
+- **vidIQ**: 75 credits left on 22 Dec, 150 a month, renews 19 Jan. At most 5 credits a run: one `vidiq_instagram_tiktok_outlier_search`
+  (space story shorts) to see which hooks are breaking out now. Copy the pattern, never the video. Paid voice, music and AI clips need Miguel's yes first.
+- **Firecrawl / Parallel Search**: fact checks on nasa.gov, esa.int and other primary sources.
+- The workspace cannot download from mcp.vidiq.com or huggingface.co, so vidIQ sounds and clips cannot go into a video for now. Use `snd*.py`.
 
 Older formats, still fine to mix in now and then:
 1. **Science races / what-ifs**: one question hook, real numbers, payoff at the end (v1 to v6).
@@ -42,7 +67,7 @@ Older formats, still fine to mix in now and then:
 ## Rules
 - Original characters and music only: no Roblox, games, cartoons, brands or real people.
 - Check every number or fact with a web search before it goes in a video.
-- Hook in the first second. 15 to 25 seconds long. Big captions in the top band (Anton font). End on a payoff or a loop.
+- Hook in the first second. 15 to 25 seconds long (stories up to 40). Big captions in the top band (Anton font). End on a payoff or a loop.
 - Posting: 2 a day, at 10:00 and 18:00 Madrid time. TikTok needs `tiktokData.title` (use the caption),
   `isAigc: true`, `PUBLIC_TO_EVERYONE`, `autoPublish: true`. Use `videoCoverMilliseconds` to pick a frame showing the hook.
 - Metricool's free plan allows a limited number of scheduled posts. If a post is refused, stop and tell Miguel.
