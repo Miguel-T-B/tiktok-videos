@@ -74,6 +74,24 @@ Numbers from 501 up. Render in sections and join them, so that one failure does 
 At most 3 finished, unposted videos. If 3 are waiting, make nothing new; just say what is blocking.
 
 ## Story ideas (unchecked: verify first, drop what does not hold)
+**Priority list (Miguel's "pro intel", step 2, 23 Dec 2026). Use these before the older list.** Emotional pattern: an older, experienced person is laughed at or ignored, stays calm, and reality proves them right. The payoff is quiet justice, never cruelty, and nobody is hurt. Use it often but not every time (at most 3 of any 5 Shorts), and vary age, gender, job and place.
+1. Why She Filled a Leaking Boat With Water (dry wooden planks swell shut)
+2. He Let the Crane Spin Loose in the Storm (tower cranes turn freely with the wind)
+3. He Covered His Orange Trees in Ice (freezing water releases heat and holds buds near 0 C)
+4. Why She Froze the Ground Before Digging (ground freezing for shafts and tunnels)
+5. He Drilled Holes in His Own Wall (weep holes let water pressure out)
+6. Why She Painted the Railway White (cooler rails, less buckling)
+7. He Cracked His New Floor on Purpose (control joints)
+8. Why She Burned the Wood Before Building (charred timber cladding)
+9. Why He Put His House on Rubber (base isolation in earthquakes)
+10. He Buried the Building Site for a Year (preloading soft soil)
+11. He Let the Air Out to Escape the Desert (low tyre pressure on sand)
+12. Why He Sank His Own Ship (semi-submersible heavy-lift ship)
+13. He Buried the Bell Before Anyone Heard It (pit casting)
+14. Why She Built the Wall Without Cement (dry stone moves and drains)
+15. Why She Lit a Fire to Stop a Fire (firebreak burning; trained crews only, no how-to)
+
+Older list:
 - Why some bridges have a gap you can see through
 - Why aeroplane windows are round
 - Why wind turbines have three blades and not four
