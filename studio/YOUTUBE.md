@@ -97,7 +97,6 @@ Older list:
 - Why wind turbines have three blades and not four
 - Why train tracks sit on loose stones
 - Why skyscrapers carry a giant swinging weight
-- Why the Leaning Tower was straightened, but not all the way
 - Why manhole covers are round
 - Why a dam curves towards the water
 - Why the pen cap has a hole
@@ -108,3 +107,4 @@ Older list:
 ## Log
 | File | Title | Posts at (Madrid) | Opening type | Status |
 |---|---|---|---|---|
+| Pisa_Dug_Under_Tower_101 | Why They Dug Under the Leaning Tower | Thu 24 Dec 2026 18:00 | odd decision that sounds wrong | scheduled (Metricool 483238897) |
