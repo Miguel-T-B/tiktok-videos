@@ -26,6 +26,19 @@ YouTube does not pay for generic, repetitive or template-based videos, and it ju
 - Put the sources in the description, plus the line: "Animated in our own 3D engine. Narration is a computer-generated voice."
 - No real people's likeness, brands' logos, copied characters or music. No politics, health or money advice, and no graphic accidents.
 
+## Blueprint from winning channels (23 Dec 2026; Miguel's "pro intel", step 1: use it in every video)
+Main model: EngPedia (1.8K subs, one month old, also made with code and three.js). Checked against Fact Me? Fact You! and Main Street Animations.
+- **Person, not topic.** EngPedia Shorts about a person making an odd choice: median 30K views (11 videos). Its other Shorts (tricks, what-ifs, facts): median 1.7K (27). Part of the gap is that the channel grew in the same weeks, so test it on ours.
+- **Warning for this niche:** on Fact Me, 7 plain "how the old wall/fortress was built" Shorts have a median of 17K, against 179K for its animal Shorts. An explained building is weak. A building someone fights about is strong.
+- **Story engine** (3.1M-view bridge Short, 149 words in 56 s): someone in charge rejects the odd design in line 1, the expert answers in three words, the normal version is chosen instead, a real test hits both, the normal one fails step by step, the odd one survives, and the last line calls back to the first.
+- **Our version:** two characters who disagree in every Short (boss and builder, customer and maker, neighbour and inventor). New people, place and object each time. Never a mayor, a ribbon, a flood bridge or a curved road. No propeller hats, white oval stick figures or bean bodies: those looks are theirs.
+- **Invented people are fine, invented engineering is not.** The mechanism must be real and sourced. If the characters are made up, the description says "Characters are fictional; the engineering is real." Never present a made-up event as history.
+- **Titles:** 4 to 8 words, no hashtags, no emoji. "Why He [odd action]", "He [built/blocked/removed] [thing] [strange detail]", "Why [normal thing] Doesn't Work". The title must not give away the reason.
+- **Cover frame:** one big character with an extreme face, or the odd object at its strangest moment, plus readable text inside the scene (a sign, a badge). Set `videoCoverMilliseconds` to that frame. Avoid far aerial shots with no face.
+- **Captions:** 1 to 3 words at a time, lower middle, never over a face.
+- **Comments:** end with a choice people can argue about. The top comments on the bridge Short (562 likes) say the engineer was wrong. Leave that one honest objection open instead of answering everything.
+- Length 45 to 56 s, 140 to 155 words.
+
 ## Changing the niche (Miguel's rule, 23 Dec 2026)
 If the results are poor or you think the niche is not working, you may propose a new one, but **ask Miguel first**. Until he answers, keep posting this niche on schedule. No answer is never a yes.
 - The weekly task judges this, not the daily one. Wait for about 15 published Shorts, then compare views, watch time and subscribers over time and with similar small channels. One bad video is no reason.
