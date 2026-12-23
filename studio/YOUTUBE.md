@@ -26,6 +26,14 @@ YouTube does not pay for generic, repetitive or template-based videos, and it ju
 - Put the sources in the description, plus the line: "Animated in our own 3D engine. Narration is a computer-generated voice."
 - No real people's likeness, brands' logos, copied characters or music. No politics, health or money advice, and no graphic accidents.
 
+## Changing the niche (Miguel's rule, 23 Dec 2026)
+If the results are poor or you think the niche is not working, you may propose a new one, but **ask Miguel first**. Until he answers, keep posting this niche on schedule. No answer is never a yes.
+- The weekly task judges this, not the daily one. Wait for about 15 published Shorts, then compare views, watch time and subscribers over time and with similar small channels. One bad video is no reason.
+- To ask: give the numbers, one recommended niche with proof that it is growing, and one simple yes/no question. Write it in the line below. Repeat it in the weekly message while it is unanswered, without changing anything.
+- When Miguel says yes in any chat, that chat updates this file (promise, references, ideas) and this line. The tasks read this file every run.
+
+**Niche proposal:** none open.
+
 ## Daily Short
 1080x1920, 35 to 55 s, one complete story (no Part 1 / Part 2). File names `y1.js`-style do not work with film2.py: use `v` + 101, 102... (`v101.html`, `v101.js`, `lines101.txt`, `vo101.json`).
 1. 0-2 s: the odd thing on screen and one line that sounds wrong. No greeting, no channel name.
