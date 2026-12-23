@@ -39,12 +39,12 @@ Keep captions and faces clear of the right 16 % and bottom 25 %.
 Set `width=1920 height=1080` on the canvas in `vN.html`; the engine and captions adapt. Do not use `title2()` there (it is laid out for vertical).
 Numbers from 501 up. Render in sections and join them, so that one failure does not cost the whole render. Keep the file under 95 MB (GitHub refuses 100).
 
-## Posting (Metricool, brand 8981894, network `youtube`)
+## Posting (Metricool, brand 9194804, network `youtube`)
 - Short: every day 18:00 Madrid. Long: Sunday 17:00 Madrid. One Short per day, never two to catch up.
 - `youtubeData`: title (under 60 characters, no clickbait the video does not pay off), type `short` or `video`, privacy `public`, madeForKids false, isAiGeneratedContent false for plain cartoons (true if anything could pass as real footage), category EDUCATION, 5 to 8 tags. autoPublish true. `text` is the description with sources and 2 or 3 hashtags.
-- **TikTok is stopped since 23 Dec 2026 (Miguel's choice: only YouTube now).** Never schedule or publish TikTok posts. Four old TikTok posts sit in Metricool as drafts: leave them, and do not count drafts.
-- **Metricool plan: FREE** = 20 published posts a calendar month, all networks together. Extra posts are accepted but silently not published. Before scheduling, count this month's published and pending (not draft) posts. December 2026: about 11 TikToks were published, so about 9 are left. At 20, do not schedule: keep the video and tell Miguel. Change this line when he says he has upgraded.
-- **Which Metricool account:** Claude is connected to the account that holds brand 8981894 ("sockonhead1"). On 23 Dec Miguel had connected his YouTube channel ("shallistart") in a second Metricool account (brand 9194804), which Claude cannot reach. If getBrandSettings shows no youtubeData, that is why: tell him that, not just "YouTube is not connected". If Claude's connection now shows another brand with YouTube on it, use that brand's id instead of 8981894. Post from one account only.
+- **TikTok is stopped since 23 Dec 2026 (Miguel's choice: only YouTube now).** Never schedule or publish TikTok posts.
+- **Metricool plan: FREE** = 20 published posts a calendar month, all networks together. Extra posts are accepted but silently not published. Before scheduling, count this month's published and pending (not draft) posts. December 2026 needs 9 (8 Shorts and 1 long video). At 20, do not schedule: keep the video and tell Miguel. Change this line when he says he has upgraded.
+- **Metricool account:** venecia32roblox2, brand 9194804, YouTube channel "shallistart". Claude was moved to it on 23 Dec 2026. The old account (brand 8981894, TikTok) is empty and retired: post from this one only.
 - **From 1 Jan 2027, while the plan is still free (Miguel chose this on 23 Dec; he will pay for Metricool if the channel grows and gives real results, so the weekly message should say plainly how it is doing):** daily does not fit. Keep one post for every Sunday long video left in the month and put Shorts on every second day. On the other nights make nothing.
 - Never make a second Metricool account to get round the limit.
 - vidIQ can also post to YouTube, but it needs Miguel's yes on every draft, so it is not used automatically.
