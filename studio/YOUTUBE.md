@@ -26,6 +26,23 @@ YouTube does not pay for generic, repetitive or template-based videos, and it ju
 - Put the sources in the description, plus the line: "Animated in our own 3D engine. Narration is a computer-generated voice."
 - No real people's likeness, brands' logos, copied characters or music. No politics, health or money advice, and no graphic accidents.
 
+## Goal: monetization (Miguel, 23 Dec 2026)
+Source: YouTube Help, checked 23 Dec 2026. Check again each month.
+| Stage | Subscribers | And one of these | Gives |
+|---|---|---|---|
+| 1. Early access | 500 | 3,000 watch hours in 12 months, or 3M Shorts views in 90 days (plus 3 public uploads in 90 days) | Fan funding and Shopping, no ads |
+| 2. Ads, until 31 Jan 2027 | 1,000 | 4,000 hours in 12 months, or 10M Shorts views in 90 days | Ad revenue |
+| 2. Ads, from 1 Feb 2027 | 1,000 | **8,000 hours** in 365 days, or **20M** Shorts views in 90 days | Ad revenue |
+
+Plan for the February numbers. Shorts-feed watch time never counts as watch hours, so:
+- **Shorts bring subscribers. The weekly long video brings the hours.** Treat the long video as the most important one of the week.
+- At 2.5 minutes watched per view, 8,000 hours is about 192,000 long-video views a year, or 3,700 per weekly video. The Shorts route is about 222,000 views every day for 90 days.
+- Start at 4 to 6 minutes. When two long videos in a row keep viewers for 40 % or more on average, try 6 to 8 minutes. This file wins over the task text on length. Never pad.
+- When a Short does well, make its story (or a close cousin) the next long video.
+- YouTube reviews the whole channel, so originality comes before speed. Never buy views or subscribers, trade subs, or use bots or ads for hours (they do not count and can end the application).
+- The weekly message gives progress to stage 1 and stage 2 in plain numbers, with no promised date.
+- **Standing permission:** apply new, well-sourced findings to style, titles, length and timing without asking, and note them here with the date. Still ask before changing the niche or spending money.
+
 ## Blueprint from winning channels (23 Dec 2026; Miguel's "pro intel", step 1: use it in every video)
 Main model: EngPedia (1.8K subs, one month old, also made with code and three.js). Checked against Fact Me? Fact You! and Main Street Animations.
 - **Person, not topic.** EngPedia Shorts about a person making an odd choice: median 30K views (11 videos). Its other Shorts (tricks, what-ifs, facts): median 1.7K (27). Part of the gap is that the channel grew in the same weeks, so test it on ours.
