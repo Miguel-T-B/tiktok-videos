@@ -45,7 +45,7 @@ If the results are poor or you think the niche is not working, you may propose a
 - To ask: give the numbers, one recommended niche with proof that it is growing, and one simple yes/no question. Write it in the line below. Repeat it in the weekly message while it is unanswered, without changing anything.
 - When Miguel says yes in any chat, that chat updates this file (promise, references, ideas) and this line. The tasks read this file every run.
 
-**Niche proposal:** none open.
+**Niche proposal:** none open. (23 Dec 2026: revenge stories about older people were considered; Miguel left the choice to Claude, who kept this niche and added the "underdog proved right" emotion. Asking first still applies to any future change.)
 
 ## Daily Short
 1080x1920, 35 to 55 s, one complete story (no Part 1 / Part 2). File names `y1.js`-style do not work with film2.py: use `v` + 101, 102... (`v101.html`, `v101.js`, `lines101.txt`, `vo101.json`).
