@@ -3,7 +3,7 @@
 Read PLAYBOOK.md too: it explains the 3D toolkit, `say.py`, the audio mix and the look rules. Where the two differ, this file wins for YouTube.
 
 **Channel promise:** "Why would anyone build it like that?" Short 3D cartoon stories, in English, about a real thing that looks like a mistake and turns out to be clever.
-Bridges, roads, buildings, machines, everyday objects. Space only when it fits that question (the TikTok account covers space).
+Bridges, roads, buildings, machines, everyday objects. Space only when it fits that question.
 
 ## Why this niche (research on 23 Dec 2026, vidIQ; "x" = views compared with that creator's usual)
 | Reference | Result | What to learn |
@@ -42,7 +42,9 @@ Numbers from 501 up. Render in sections and join them, so that one failure does 
 ## Posting (Metricool, brand 8981894, network `youtube`)
 - Short: every day 18:00 Madrid. Long: Sunday 17:00 Madrid. One Short per day, never two to catch up.
 - `youtubeData`: title (under 60 characters, no clickbait the video does not pay off), type `short` or `video`, privacy `public`, madeForKids false, isAiGeneratedContent false for plain cartoons (true if anything could pass as real footage), category EDUCATION, 5 to 8 tags. autoPublish true. `text` is the description with sources and 2 or 3 hashtags.
-- **Metricool plan: FREE** = 20 published posts a calendar month, TikTok and YouTube together. Extra posts are accepted but silently not published. Before scheduling, count this month's published and pending posts on both networks. At 20, do not schedule: keep the video and tell Miguel. Change this line when he says he has upgraded.
+- **TikTok is stopped since 23 Dec 2026 (Miguel's choice: only YouTube now).** Never schedule or publish TikTok posts. Four old TikTok posts sit in Metricool as drafts: leave them, and do not count drafts.
+- **Metricool plan: FREE** = 20 published posts a calendar month, all networks together. Extra posts are accepted but silently not published. Before scheduling, count this month's published and pending (not draft) posts. December 2026: about 11 TikToks were published, so about 9 are left. At 20, do not schedule: keep the video and tell Miguel. Change this line when he says he has upgraded.
+- **From 1 Jan 2027, while the plan is still free:** daily does not fit. Keep one post for every Sunday long video left in the month and put Shorts on every second day. On the other nights make nothing.
 - Never make a second Metricool account to get round the limit.
 - vidIQ can also post to YouTube, but it needs Miguel's yes on every draft, so it is not used automatically.
 

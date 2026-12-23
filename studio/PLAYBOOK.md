@@ -1,3 +1,5 @@
+> **TikTok posting stopped on 23 Dec 2026 (Miguel's choice). The active channel is YouTube: see YOUTUBE.md. This file stays as the guide to the 3D toolkit.**
+
 # TikTok studio playbook (@sockonhead1)
 
 Goal: grow the TikTok account to 5,000 followers. Niche: space and science.
@@ -101,10 +103,10 @@ Older formats, still fine to mix in now and then:
 | Sun_Turns_Off_06 | Mon 21 Dec 18:00 | what-if |
 | Jump_On_6_Worlds_02 | Tue 22 Dec 10:00 | race |
 | Race_To_The_Moon_04 | Tue 22 Dec 18:00 | race |
-| Longest_Day_03 | Wed 23 Dec 18:00 | race |
+| Longest_Day_03 | Wed 23 Dec (NOT posted, draft) 18:00 | race |
 | NASA_Lost_Spaceship_3D_Part1_12 | Sun 20 Dec 12:00 | 3D story part 1 (Mars Climate Orbiter) |
 | NASA_Lost_Spaceship_3D_Part2_13 | Sun 20 Dec 20:00 | 3D story part 2 |
 | Hubble_Blurry_Part1_14 | Wed 23 Dec 12:00 | 3D story part 1 (Hubble mirror flaw), voiced |
-| Hubble_Blurry_Part2_15 | Wed 23 Dec 20:00 | 3D story part 2 (3 washers) |
-| Genesis_Catch_Part1_16 | Thu 24 Dec 12:00 | 3D story part 1 (Genesis capsule, stunt pilots), voiced |
-| Genesis_Catch_Part2_17 | Thu 24 Dec 20:00 | 3D story part 2 (4 upside-down switches) |
+| Hubble_Blurry_Part2_15 | Wed 23 Dec (NOT posted, draft) 20:00 | 3D story part 2 (3 washers) |
+| Genesis_Catch_Part1_16 | Thu 24 Dec (NOT posted, draft) 12:00 | 3D story part 1 (Genesis capsule, stunt pilots), voiced |
+| Genesis_Catch_Part2_17 | Thu 24 Dec (NOT posted, draft) 20:00 | 3D story part 2 (4 upside-down switches) |
