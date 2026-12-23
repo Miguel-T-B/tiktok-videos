@@ -1,5 +1,5 @@
 // tiny toon WebGL2 engine
-const G=document.createElement('canvas');G.width=1080;G.height=1920;
+const G=document.createElement('canvas');G.width=c.width;G.height=c.height;
 const gl=G.getContext('webgl2',{antialias:true,preserveDrawingBuffer:true,premultipliedAlpha:false,alpha:true});
 const VS=`#version 300 es
 layout(location=0) in vec3 p;layout(location=1) in vec3 n;layout(location=2) in vec2 t;
@@ -54,8 +54,8 @@ function D(m,o={}){gl.uniformMatrix4fv(UL.M,false,CUR);gl.bindVertexArray(m.vao)
  if(o.ol){gl.enable(gl.CULL_FACE);gl.cullFace(gl.FRONT);gl.uniform1f(UL.O,o.ol/scaleOf(CUR));gl.uniform1f(UL.mode,1);gl.drawElements(gl.TRIANGLES,m.n,gl.UNSIGNED_INT,0)}
  gl.uniform1f(UL.O,0);gl.uniform1f(UL.mode,o.mode??0);if(o.two){gl.disable(gl.CULL_FACE)}else{gl.enable(gl.CULL_FACE);gl.cullFace(gl.BACK)}gl.drawElements(gl.TRIANGLES,m.n,gl.UNSIGNED_INT,0);
  if(blend){gl.disable(gl.BLEND);gl.depthMask(true)}}
-let CAMP=[0,0,5],VPM=null;function camera(eye,tgt,fov=40,up=[0,1,0],far=400){CAMP=eye;const VP=VPM=M4.mul(M4.persp(fov*PI/180,1080/1920,.05,far),M4.look(eye,tgt,up));gl.uniformMatrix4fv(UL.VP,false,VP);gl.uniform3fv(UL.cam,eye)}
-function begin3(o={}){TORCH.length=0;gl.viewport(0,0,1080,1920);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.useProgram(PR);gl.uniform3fv(UL.L,o.L||[-.5,.8,.6]);gl.uniform3fv(UL.amb,o.amb||[.55,.55,.6]);gl.uniform3fv(UL.rimC,o.rim||[1,1,1]);gl.uniform3fv(UL.fogC,o.fogC||[0,0,0]);gl.uniform1f(UL.fog0,o.fog0??1e4);gl.uniform1f(UL.fog1,o.fog1??2e4);
+let CAMP=[0,0,5],VPM=null;function camera(eye,tgt,fov=40,up=[0,1,0],far=400){CAMP=eye;const VP=VPM=M4.mul(M4.persp(fov*PI/180,c.width/c.height,.05,far),M4.look(eye,tgt,up));gl.uniformMatrix4fv(UL.VP,false,VP);gl.uniform3fv(UL.cam,eye)}
+function begin3(o={}){TORCH.length=0;gl.viewport(0,0,c.width,c.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.useProgram(PR);gl.uniform3fv(UL.L,o.L||[-.5,.8,.6]);gl.uniform3fv(UL.amb,o.amb||[.55,.55,.6]);gl.uniform3fv(UL.rimC,o.rim||[1,1,1]);gl.uniform3fv(UL.fogC,o.fogC||[0,0,0]);gl.uniform1f(UL.fog0,o.fog0??1e4);gl.uniform1f(UL.fog1,o.fog1??2e4);
  gl.uniform3fv(UL.Lc,o.Lc||[1,1,1]);gl.uniform3fv(UL.gnd,o.gnd||[0,0,0]);gl.uniform1f(UL.hemi,o.gnd?1:0);const pt=o.pts||[];gl.uniform3fv(UL.PL,[...(pt[0]?.p||[0,0,0]),...(pt[1]?.p||[0,0,0])]);gl.uniform3fv(UL.PLc,[...(pt[0]?.c||[0,0,0]),...(pt[1]?.c||[0,0,0])]);gl.uniform1fv(UL.PLr,[pt[0]?.r||0,pt[1]?.r||0]);CUR=M4.id()}
 function end3(){x.setTransform(1,0,0,1,0,0);x.drawImage(G,0,0)}
 // bone: cylinder from a to b with radius r (in current space)
@@ -140,4 +140,4 @@ function ground(size,col,t){grp(()=>{RX(-PI/2);SC(size,size,1);D(QUAD,{c:col,t,t
 function wall(z,w,h,col,t,y0=0){grp(()=>{T3(0,y0+h/2,z);SC(w,h,1);D(QUAD,{c:col,t})})}
 function globe(img,r,rot,atm,tilt=.4){grp(()=>{SC(r);RZ(tilt);RY(rot);D(SPH,{c:'#ffffff',t:tex(im[img]),toon:0,ol:.012})});if(atm)grp(()=>{SC(r*1.07);D(SPH,{c:atm,mode:2,a:1})})}
 
-function proj(p){const m=VPM,X=m[0]*p[0]+m[4]*p[1]+m[8]*p[2]+m[12],Y=m[1]*p[0]+m[5]*p[1]+m[9]*p[2]+m[13],W=m[3]*p[0]+m[7]*p[1]+m[11]*p[2]+m[15];return[(X/W*.5+.5)*1080,(1-(Y/W*.5+.5))*1920]}
+function proj(p){const m=VPM,X=m[0]*p[0]+m[4]*p[1]+m[8]*p[2]+m[12],Y=m[1]*p[0]+m[5]*p[1]+m[9]*p[2]+m[13],W=m[3]*p[0]+m[7]*p[1]+m[11]*p[2]+m[15];return[(X/W*.5+.5)*c.width,(1-(Y/W*.5+.5))*c.height]}

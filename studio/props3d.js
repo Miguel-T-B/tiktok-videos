@@ -73,27 +73,28 @@ function hubble(o={}){const T=o.T||0,OL=.025;grp(()=>{
 })}
 const TOR2=torusG(1,.16,40,12);
 // ---------- space ----------
-function spaceBg(seed=3,tw=0){const g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#03040f');g.addColorStop(1,'#0d0a26');x.fillStyle=g;x.fillRect(0,0,1080,1920);
- for(let k=0;k<300;k++){const a=.25+.75*rnd(k*1.7+seed),f=tw?(.6+.4*Math.sin(tw*3+k)):1;x.globalAlpha=a*f;x.fillStyle=k%17?'#fff':'#ffd9a8';x.beginPath();x.arc(rnd(k*3+seed)*1080,rnd(k*7+seed*2)*1920,.7+rnd(k+seed)*1.8,0,7);x.fill()}x.globalAlpha=1;
- const n=x.createRadialGradient(780,520,0,780,520,700);n.addColorStop(0,'rgba(90,60,170,.22)');n.addColorStop(1,'rgba(40,20,90,0)');x.fillStyle=n;x.fillRect(0,0,1080,1920)}
+const CW=c.width,CH=c.height,SY=CH>CW?1380:780; // the canvas size in vN.html decides: 1080x1920 Short, 1920x1080 long video
+function spaceBg(seed=3,tw=0){const g=x.createLinearGradient(0,0,0,CH);g.addColorStop(0,'#03040f');g.addColorStop(1,'#0d0a26');x.fillStyle=g;x.fillRect(0,0,CW,CH);
+ for(let k=0;k<300;k++){const a=.25+.75*rnd(k*1.7+seed),f=tw?(.6+.4*Math.sin(tw*3+k)):1;x.globalAlpha=a*f;x.fillStyle=k%17?'#fff':'#ffd9a8';x.beginPath();x.arc(rnd(k*3+seed)*CW,rnd(k*7+seed*2)*CH,.7+rnd(k+seed)*1.8,0,7);x.fill()}x.globalAlpha=1;
+ const n=x.createRadialGradient(780,520,0,780,520,700);n.addColorStop(0,'rgba(90,60,170,.22)');n.addColorStop(1,'rgba(40,20,90,0)');x.fillStyle=n;x.fillRect(0,0,CW,CH)}
 function earth3(p,r,rot){grp(()=>{T3(...p);RX(-PI/2+.35);globe('tex_earth.jpg',r,rot,'#6ab8ff',.3)});grp(()=>{T3(...p);SC(r*1.025);D(SPH,{c:'#8fd0ff',mode:2,a:1})})}
 // ---------- camera, light, post ----------
 // shot: a,b = {e:[eye],t:[target],f:fov,r:roll}; q 0..1 already eased; creep adds a slow push so holds never freeze
 function shot(a,b,q,o={}){const e=v3.lerp(a.e,b.e,q),t=v3.lerp(a.t,b.t,q),f=lp(a.f??40,b.f??a.f??40,q),r=lp(a.r||0,b.r||0,q);let up=[Math.sin(r),Math.cos(r),0];if(o.shake){const s=o.shake,T=o.T||0;e[0]+=Math.sin(T*97)*s;e[1]+=Math.cos(T*83)*s;}camera(e,t,f,up,o.far||400)}
-function bg2(a,b){const g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,a);g.addColorStop(1,b);x.fillStyle=g;x.fillRect(0,0,1080,1920)}
+function bg2(a,b){const g=x.createLinearGradient(0,0,0,CH);g.addColorStop(0,a);g.addColorStop(1,b);x.fillStyle=g;x.fillRect(0,0,CW,CH)}
 function post(o={}){x.setTransform(1,0,0,1,0,0);
- if(o.tint){x.globalCompositeOperation='soft-light';x.fillStyle=o.tint;x.fillRect(0,0,1080,1920);x.globalCompositeOperation='source-over'}
+ if(o.tint){x.globalCompositeOperation='soft-light';x.fillStyle=o.tint;x.fillRect(0,0,CW,CH);x.globalCompositeOperation='source-over'}
  for(const b of o.beams||[]){x.globalCompositeOperation='lighter';const[ax,ay,bx,by,w0,w1,c,a]=b;const dx=bx-ax,dy=by-ay,L=Math.hypot(dx,dy),nx=-dy/L,ny=dx/L;const g=x.createLinearGradient(ax,ay,bx,by);g.addColorStop(0,`rgba(${c},${a})`);g.addColorStop(1,`rgba(${c},0)`);x.fillStyle=g;x.beginPath();x.moveTo(ax+nx*w0,ay+ny*w0);x.lineTo(bx+nx*w1,by+ny*w1);x.lineTo(bx-nx*w1,by-ny*w1);x.lineTo(ax-nx*w0,ay-ny*w0);x.fill();x.globalCompositeOperation='source-over'}
- if(o.motes){const[n,T,c]=o.motes;x.globalCompositeOperation='lighter';for(let i=0;i<n;i++){const px=(rnd(i)*1080+T*(8+rnd(i*3)*14))%1080,py=(rnd(i*7)*1920+Math.sin(T*.7+i)*30-T*6+1920)%1920;x.fillStyle=`rgba(${c},${.12+.25*rnd(i*5)})`;x.beginPath();x.arc(px,py,1.5+rnd(i*9)*2.5,0,TAU);x.fill()}x.globalCompositeOperation='source-over'}
- if(o.flash){x.fillStyle=`rgba(255,255,255,${o.flash})`;x.fillRect(0,0,1080,1920)}
- const v=o.vig??.55;if(v>0){const g=x.createRadialGradient(540,880,380,540,960,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,`rgba(0,0,0,${v})`);x.fillStyle=g;x.fillRect(0,0,1080,1920)}
+ if(o.motes){const[n,T,c]=o.motes;x.globalCompositeOperation='lighter';for(let i=0;i<n;i++){const px=(rnd(i)*CW+T*(8+rnd(i*3)*14))%CW,py=(rnd(i*7)*CH+Math.sin(T*.7+i)*30-T*6+CH)%CH;x.fillStyle=`rgba(${c},${.12+.25*rnd(i*5)})`;x.beginPath();x.arc(px,py,1.5+rnd(i*9)*2.5,0,TAU);x.fill()}x.globalCompositeOperation='source-over'}
+ if(o.flash){x.fillStyle=`rgba(255,255,255,${o.flash})`;x.fillRect(0,0,CW,CH)}
+ const v=o.vig??.55;if(v>0){const g=x.createRadialGradient(CW/2,CH/2-80,380,CW/2,CH/2,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,`rgba(0,0,0,${v})`);x.fillStyle=g;x.fillRect(0,0,CW,CH)}
  // caption scrim so captions stay readable on bright sets
- const g2=x.createLinearGradient(0,1380,0,1680);g2.addColorStop(0,'rgba(0,0,0,0)');g2.addColorStop(.5,`rgba(0,0,0,${o.scrim??.28})`);g2.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g2;x.fillRect(0,1380,1080,300)}
+ const g2=x.createLinearGradient(0,SY,0,SY+300);g2.addColorStop(0,'rgba(0,0,0,0)');g2.addColorStop(.5,`rgba(0,0,0,${o.scrim??.28})`);g2.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g2;x.fillRect(0,SY,CW,300)}
 // scene clock: S=[[t,key],...]
 function sceneAt(S,T,DUR){const si=S.reduce((a,s,i)=>T>=s[0]?i:a,0),u=T-S[si][0],d=(S[si+1]?S[si+1][0]:DUR)-S[si][0];return{k:S[si][1],u,d,q:ez(u/d),lin:cl(u/d)}}
 // hit-style key: fast out with overshoot then hold
 const hitk=(u,t0,d=.18,os=.25)=>{const k=cl((u-t0)/d);if(k<=0)return 0;if(k>=1)return 1+os*Math.exp(-(u-t0-d)*9)*Math.sin((u-t0-d)*22);return out(k)*(1+os*k*k)};
 function partPill(T,t0,txt1){x.setTransform(1,0,0,1,0,0);const s=back((T-t0)/.35);if(s<=0)return;x.save();x.translate(540,1180);x.scale(s,s);fillO(()=>x.roundRect(-330,-70,660,140,70),YE,10);txt(txt1,0,26,78,INK);x.restore()}
 // captions above the TikTok button zone (bottom 25 %) and title below the top tabs (top 8 %)
-function cap2(CAP,T,Y=1300){x.setTransform(1,0,0,1,0,0);for(const[t0,t1,s]of CAP){if(T<t0||T>=t1)continue;const p=back((T-t0)/.16);const parts=s.split('^');x.font='100px A';const ws=parts.map(q=>x.measureText(q).width),W=ws.reduce((a,b)=>a+b,0),k=Math.min(1,900/W)*lp(.7,1,p);x.save();x.translate(540,Y);x.rotate(lp(-.04,0,p));x.scale(k,k);let px=-W/2;parts.forEach((q,i)=>{txt(q,px+ws[i]/2,0,100,i%2?YE:IV,{st:20});px+=ws[i]});x.restore()}}
+function cap2(CAP,T,Y=CH>CW?1300:940){x.setTransform(1,0,0,1,0,0);for(const[t0,t1,s]of CAP){if(T<t0||T>=t1)continue;const p=back((T-t0)/.16);const parts=s.split('^');x.font='100px A';const ws=parts.map(q=>x.measureText(q).width),W=ws.reduce((a,b)=>a+b,0),k=Math.min(1,CW*5/6/W)*lp(.7,1,p);x.save();x.translate(CW/2,Y);x.rotate(lp(-.04,0,p));x.scale(k,k);let px=-W/2;parts.forEach((q,i)=>{txt(q,px+ws[i]/2,0,100,i%2?YE:IV,{st:20});px+=ws[i]});x.restore()}}
 function title2(t1,part,a=1){x.setTransform(1,0,0,1,0,0);x.globalAlpha=a;const g=x.createLinearGradient(0,120,0,420);g.addColorStop(0,'rgba(5,5,12,.55)');g.addColorStop(1,'rgba(5,5,12,0)');x.fillStyle=g;x.fillRect(0,120,1080,300);txt(t1,540,262,62,IV,{st:14,max:860});fillO(()=>x.roundRect(440,290,200,58,29),YE,7);txt(part,540,334,42,INK);x.globalAlpha=1}
