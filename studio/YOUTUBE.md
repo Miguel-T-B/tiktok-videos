@@ -94,7 +94,7 @@ At most 3 finished, unposted videos. If 3 are waiting, make nothing new; just sa
 **Priority list (Miguel's "pro intel", step 2, 23 Dec 2026). Use these before the older list.** Emotional pattern: an older, experienced person is laughed at or ignored, stays calm, and reality proves them right. The payoff is quiet justice, never cruelty, and nobody is hurt. Use it often but not every time (at most 3 of any 5 Shorts), and vary age, gender, job and place.
 1. Why She Filled a Leaking Boat With Water (dry wooden planks swell shut)
 2. He Let the Crane Spin Loose in the Storm (tower cranes turn freely with the wind)
-3. He Covered His Orange Trees in Ice (freezing water releases heat and holds buds near 0 C)
+3. (used, 102: strawberries instead of oranges, because the sources for overhead spraying are stronger)
 4. Why She Froze the Ground Before Digging (ground freezing for shafts and tunnels)
 5. He Drilled Holes in His Own Wall (weep holes let water pressure out)
 6. Why She Painted the Railway White (cooler rails, less buckling)
@@ -125,3 +125,4 @@ Older list:
 | File | Title | Posts at (Madrid) | Opening type | Status |
 |---|---|---|---|---|
 | Pisa_Dug_Under_Tower_101 | Why They Dug Under the Leaning Tower | Thu 24 Dec 2026 18:00 | odd decision that sounds wrong | scheduled (Metricool 483238897) |
+| Strawberry_Ice_102 | Why She Froze Her Own Strawberries | Fri 25 Dec 2026 18:00 | flat claim that sounds wrong | waiting |

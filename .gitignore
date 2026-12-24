@@ -6,3 +6,4 @@ studio/tmp*.mp4
 studio/*.log
 studio/*.wav
 studio/*.mp4
+__pycache__/

@@ -106,6 +106,7 @@ function person(ch,p,T){const OL=.022,sd=ch.seed||0;const bl=p.blink??(((T*.37+s
    if(ch.cap)grp(()=>{T3(0,.13,-.02);SC(.37,.26,.37);D(SPH,{c:ch.cap,ol:.02});T3(0,-.05,.85);SC(.9,.12,.55);D(SPH,{c:ch.cap,ol:.02})});
    if(ch.headset)grp(()=>{T3(0,.06,-.18);SC(.37,.33,.3);D(SPH,{c:ch.hair})});
    if(!ch.hood&&!ch.helmet)for(const s of[-1,1])BALL([s*.33,-.02,0],.06,{c:ch.skin,ol:.012});
+   if(ch.top)ch.top(); // extra headwear or moustache, in head space (head radius .34)
    if(ch.backpack)grp(()=>{T3(0,-.55,-.4);D(rbox(.6,.7,.3,.08),{c:'#e9eaee',ol:.02})});
   })})})}
 const PZ={

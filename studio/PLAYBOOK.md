@@ -71,6 +71,8 @@ Older formats, still fine to mix in now and then:
 - The owner (Miguel) has given standing consent to make videos and post them automatically.
   Never ask for or use the TikTok password: Metricool does the posting.
 
+- v102 (strawberries) adds `berry_sets.js`: night farm beds, sprinklers, ice shells, talking flower and berry, thermometer, sinkhole cutaway; `person()` takes `ch.top()` for hats and moustaches. Render time was 17 minutes and the CRF 17 file was 102 MB, so re-encode to CRF 21 when muxing (95 MB limit).
+
 ## Making a video (all in this folder)
 - Every video is a 1080x1920 canvas page: `vN.html` loads `lib.js` (text, captions, astronaut),
   `rig.js` (dancers, moves, planets with faces), `town.js` (town backdrop, camera, captions) and `vN.js`.
