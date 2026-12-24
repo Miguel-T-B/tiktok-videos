@@ -124,5 +124,5 @@ Older list:
 ## Log
 | File | Title | Posts at (Madrid) | Opening type | Status |
 |---|---|---|---|---|
-| Pisa_Dug_Under_Tower_101 | Why They Dug Under the Leaning Tower | Thu 24 Dec 2026 18:00 | odd decision that sounds wrong | scheduled (Metricool 483238897) |
-| Strawberry_Ice_102 | Why She Froze Her Own Strawberries | Fri 25 Dec 2026 18:00 | flat claim that sounds wrong | waiting |
+| Pisa_Dug_Under_Tower_101 | Why They Dug Under the Leaning Tower | Thu 24 Dec 2026 18:00 | odd decision that sounds wrong | published https://www.youtube.com/shorts/sD_C_4DH4To |
+| Strawberry_Ice_102 | Why She Froze Her Own Strawberries | Fri 25 Dec 2026 18:00 | flat claim that sounds wrong | scheduled (Metricool 484848102) |
