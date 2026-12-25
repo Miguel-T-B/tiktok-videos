@@ -126,4 +126,4 @@ Older list:
 |---|---|---|---|---|
 | Pisa_Dug_Under_Tower_101 | Why They Dug Under the Leaning Tower | Thu 24 Dec 2026 18:00 | odd decision that sounds wrong | published https://www.youtube.com/shorts/sD_C_4DH4To |
 | Strawberry_Ice_102 | Why She Froze Her Own Strawberries | Fri 25 Dec 2026 18:00 | flat claim that sounds wrong | published https://www.youtube.com/shorts/XkW9DTm3-wk |
-| Storm_Crane_103 | He Let the Crane Spin Loose in the Storm | Sat 26 Dec 2026 18:00 | dare / choice question | waiting |
+| Storm_Crane_103 | He Let the Crane Spin Loose in the Storm | Sat 26 Dec 2026 18:00 | dare / choice question | scheduled (Metricool 486052897) |
