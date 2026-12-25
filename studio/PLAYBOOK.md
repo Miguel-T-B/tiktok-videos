@@ -72,6 +72,7 @@ Older formats, still fine to mix in now and then:
   Never ask for or use the TikTok password: Metricool does the posting.
 
 - v102 (strawberries) adds `berry_sets.js`: night farm beds, sprinklers, ice shells, talking flower and berry, thermometer, sinkhole cutaway; `person()` takes `ch.top()` for hats and moustaches. Render time was 17 minutes and the CRF 17 file was 102 MB, so re-encode to CRF 21 when muxing (95 MB limit).
+- v103 (crane) adds `crane_sets.js`: lattice tower crane that turns, bends and falls, storm/evening building site, wind streaks, 3D arrows (`arrow3`), lever box, cabin with a live window, weathervane. Colours need six digits (`#ffffff`, not `#fff`). `say.py` takes about 2 minutes, so run it in the background; speed 1.14 gives 55.8 s for 155 words.
 
 ## Making a video (all in this folder)
 - Every video is a 1080x1920 canvas page: `vN.html` loads `lib.js` (text, captions, astronaut),
