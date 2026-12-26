@@ -107,7 +107,7 @@ At most 3 finished, unposted videos. If 3 are waiting, make nothing new; just sa
 
 ## Story ideas (unchecked: verify first, drop what does not hold)
 **Priority list (Miguel's "pro intel", step 2, 23 Dec 2026). Use these before the older list.** Emotional pattern: an older, experienced person is laughed at or ignored, stays calm, and reality proves them right. The payoff is quiet justice, never cruelty, and nobody is hurt. Use it often but not every time (at most 3 of any 5 Shorts), and vary age, gender, job and place.
-1. Why She Filled a Leaking Boat With Water (dry wooden planks swell shut)
+1. (used, 104: sunk in the lake, not filled on land, because WoodenBoat warns against more than a few inches of water in a hull ashore)
 2. (used, 103: crane left spinning in the storm)
 3. (used, 102: strawberries instead of oranges, because the sources for overhead spraying are stronger)
 4. Why She Froze the Ground Before Digging (ground freezing for shafts and tunnels)
@@ -152,3 +152,4 @@ Older list:
 | Strawberry_Ice_102 | Why She Froze Her Own Strawberries | Fri 25 Dec 2026 18:00 | flat claim that sounds wrong | published https://www.youtube.com/shorts/XkW9DTm3-wk |
 | Storm_Crane_103 | He Let the Crane Spin Loose in the Storm | Sat 26 Dec 2026 18:00 | dare / choice question | scheduled (Metricool 486052897) |
 | Chicago_Lifted_City_501 | Why He Built Chicago's Sewers ABOVE the Street | Sun 27 Dec 2026 17:00 | odd decision with a date | scheduled (Metricool 486599168) |
+| Sunken_Boats_104 | Why She Sank Her Own Rowing Boats | Sun 27 Dec 2026 18:00 | mystery / disaster on screen | waiting |
