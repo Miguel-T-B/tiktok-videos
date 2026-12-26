@@ -16,6 +16,21 @@ Bridges, roads, buildings, machines, everyday objects. Space only when it fits t
 | Why Did His Bees Make Blue Honey? (YouTube, 33 s) | 209K, 5.9x | A mystery you can see |
 | Channels under 4 months old: Fact Me? Fact You!, Whyalaya, Main Street Animations | 64M, 11M and 11M total views | Animated "why" channels can grow from zero |
 
+**Trend check 26 Dec 2026 (vidIQ outliers, Shorts, this month, 5 credits, 13 left until 19 Jan). Next week: the Instagram/TikTok search if at least 15 credits, otherwise free web searches only.**
+| Reference | Result | What to learn |
+|---|---|---|
+| Why Are Bus Stops Made of Concrete? (Things Explained, 17.9K subs, 2:16) | 1.4M in 5 days, 8.3x | An everyday thing nobody looks at; a longer Short can work |
+| Why He Cut 1,000 Holes In A Brand-New Bridge (How It's Built, 8.1K subs, 1:34) | 1.4M, 63x | Our exact pattern: person + destructive act + number |
+| Why Are Ship Anchors Shaped Like That? (Lens Riddle, 18K, 0:26) | 1.5M, 224x | Shape question about a famous object |
+| How Engineers Build Houses on Steep Hillsides (Feeder Studio, 1.3K, 1:08) | 152K in 6 days, 231x | Tiny channels still break out |
+| Why Does This Bridge Dive Into the Ocean? (Joseph Martin, 0:53) | 86K in 4 days, 29x | A road that seems to end in water |
+| How Does Big Ben Still Ring With a Crack in It? (Cutaway Home, 13.8K, 1:47) | 252K, 29x | A famous thing that is broken and still works |
+
+Reading: the niche is alive and growing, not fading. "Why" + everyday or famous object wins, and several winners run 1:30 to 2:20, longer than ours. It is also getting crowded, so the characters and the argument between them are what make ours different. Test one Short of 75 to 100 s when Metricool shows data for the first ones.
+
+## Results
+- **26 Dec 2026:** 2 Shorts out (24 and 25 Dec), 0 subscribers. Metricool shows no per-video views or watch time yet (channel connected 23 Dec), so there is no best opening or topic to report. Do not guess one. Next check: Sat 2 Jan.
+
 Learn the pattern (hook, pace, payoff). Never copy a video, script, title, shot list or character, and never download or re-upload anyone's clips.
 
 ## Rules that keep the channel eligible to earn
@@ -108,6 +123,15 @@ At most 3 finished, unposted videos. If 3 are waiting, make nothing new; just sa
 14. Why She Built the Wall Without Cement (dry stone moves and drains)
 15. Why She Lit a Fire to Stop a Fire (firebreak burning; trained crews only, no how-to)
 
+Added 26 Dec 2026 from the trend check (unchecked):
+16. Why He Built the Bus Stop Road Out of Concrete (asphalt ruts under standing buses). Crowded this week: wait a month
+17. Why She Bent the Railway Pipe Into a Loop (expansion loops in long pipelines)
+18. He Built the Bridge Too High on Purpose (camber: it settles flat under load)
+19. Why He Left a Hole in the Middle of the Dam (spillway) / Why the Dam Has Teeth (energy dissipators)
+20. She Made the Lighthouse Stairs Hollow (tapered, interlocked stone towers)
+21. Why He Hung the Bell With a Crack Still in It (turned so the hammer hits another spot)
+22. Why the Bridge Dives Into the Sea (bridge to tunnel, so ships can pass)
+
 Older list:
 - Why some bridges have a gap you can see through
 - Why aeroplane windows are round
@@ -119,7 +143,7 @@ Older list:
 - Why the pen cap has a hole
 - Why some ships have a bulb under the front
 - Why Mexico City's buildings sink, and one was lifted back
-- Long: the Millau Viaduct, or the skyscraper that was secretly repaired at night (Citicorp)
+- Long: how Mexico City's cathedral was levelled by digging under it, the Millau Viaduct, or the skyscraper that was secretly repaired at night (Citicorp)
 
 ## Log
 | File | Title | Posts at (Madrid) | Opening type | Status |
@@ -127,3 +151,4 @@ Older list:
 | Pisa_Dug_Under_Tower_101 | Why They Dug Under the Leaning Tower | Thu 24 Dec 2026 18:00 | odd decision that sounds wrong | published https://www.youtube.com/shorts/sD_C_4DH4To |
 | Strawberry_Ice_102 | Why She Froze Her Own Strawberries | Fri 25 Dec 2026 18:00 | flat claim that sounds wrong | published https://www.youtube.com/shorts/XkW9DTm3-wk |
 | Storm_Crane_103 | He Let the Crane Spin Loose in the Storm | Sat 26 Dec 2026 18:00 | dare / choice question | scheduled (Metricool 486052897) |
+| Chicago_Lifted_City_501 | Why He Built Chicago's Sewers ABOVE the Street | Sun 27 Dec 2026 17:00 | odd decision with a date | scheduling |
