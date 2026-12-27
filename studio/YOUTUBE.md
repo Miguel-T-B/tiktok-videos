@@ -117,7 +117,7 @@ At most 3 finished, unposted videos. If 3 are waiting, make nothing new; just sa
 8. Why She Burned the Wood Before Building (charred timber cladding)
 9. Why He Put His House on Rubber (base isolation in earthquakes)
 10. He Buried the Building Site for a Year (preloading soft soil)
-11. He Let the Air Out to Escape the Desert (low tyre pressure on sand)
+11. (used, 105: tyres let down in the desert; the print gets longer, hardly wider)
 12. Why He Sank His Own Ship (semi-submersible heavy-lift ship)
 13. He Buried the Bell Before Anyone Heard It (pit casting)
 14. Why She Built the Wall Without Cement (dry stone moves and drains)
@@ -151,5 +151,6 @@ Older list:
 | Pisa_Dug_Under_Tower_101 | Why They Dug Under the Leaning Tower | Thu 24 Dec 2026 18:00 | odd decision that sounds wrong | published https://www.youtube.com/shorts/sD_C_4DH4To |
 | Strawberry_Ice_102 | Why She Froze Her Own Strawberries | Fri 25 Dec 2026 18:00 | flat claim that sounds wrong | published https://www.youtube.com/shorts/XkW9DTm3-wk |
 | Storm_Crane_103 | He Let the Crane Spin Loose in the Storm | Sat 26 Dec 2026 18:00 | dare / choice question | published https://www.youtube.com/shorts/sEtwJ3p2QXI |
-| Chicago_Lifted_City_501 | Why He Built Chicago's Sewers ABOVE the Street | Sun 27 Dec 2026 17:00 | odd decision with a date | scheduled (Metricool 486599168) |
-| Sunken_Boats_104 | Why She Sank Her Own Rowing Boats | Sun 27 Dec 2026 18:00 | mystery / disaster on screen | scheduled (Metricool 487377319) |
+| Chicago_Lifted_City_501 | Why He Built Chicago's Sewers ABOVE the Street | Sun 27 Dec 2026 17:00 | odd decision with a date | published https://www.youtube.com/watch?v=xSiR2SYQ8_E |
+| Sunken_Boats_104 | Why She Sank Her Own Rowing Boats | Sun 27 Dec 2026 18:00 | mystery / disaster on screen | published https://www.youtube.com/shorts/9MSBfu0fdrY |
+| Soft_Tires_105 | She Flattened Her Own Tires in the Desert | Mon 28 Dec 2026 18:00 | shouted argument, mid-action | waiting |
