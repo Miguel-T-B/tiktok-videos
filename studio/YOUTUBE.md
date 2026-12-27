@@ -153,4 +153,4 @@ Older list:
 | Storm_Crane_103 | He Let the Crane Spin Loose in the Storm | Sat 26 Dec 2026 18:00 | dare / choice question | published https://www.youtube.com/shorts/sEtwJ3p2QXI |
 | Chicago_Lifted_City_501 | Why He Built Chicago's Sewers ABOVE the Street | Sun 27 Dec 2026 17:00 | odd decision with a date | published https://www.youtube.com/watch?v=xSiR2SYQ8_E |
 | Sunken_Boats_104 | Why She Sank Her Own Rowing Boats | Sun 27 Dec 2026 18:00 | mystery / disaster on screen | published https://www.youtube.com/shorts/9MSBfu0fdrY |
-| Soft_Tires_105 | She Flattened Her Own Tires in the Desert | Mon 28 Dec 2026 18:00 | shouted argument, mid-action | waiting |
+| Soft_Tires_105 | She Flattened Her Own Tires in the Desert | Mon 28 Dec 2026 18:00 | shouted argument, mid-action | scheduled (Metricool 488866041) |
