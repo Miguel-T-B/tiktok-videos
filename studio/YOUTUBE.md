@@ -154,4 +154,4 @@ Older list:
 | Chicago_Lifted_City_501 | Why He Built Chicago's Sewers ABOVE the Street | Sun 27 Dec 2026 17:00 | odd decision with a date | published https://www.youtube.com/watch?v=xSiR2SYQ8_E |
 | Sunken_Boats_104 | Why She Sank Her Own Rowing Boats | Sun 27 Dec 2026 18:00 | mystery / disaster on screen | published https://www.youtube.com/shorts/9MSBfu0fdrY |
 | Soft_Tires_105 | She Flattened Her Own Tires in the Desert | Mon 28 Dec 2026 18:00 | shouted argument, mid-action | published https://www.youtube.com/shorts/b7btTLrM1rs |
-| Buried_Bell_106 | He Buried the Bell Before Anyone Heard It | Tue 29 Dec 2026 18:00 | deadpan reversal (she ordered a bell, he gave her a hole) | waiting |
+| Buried_Bell_106 | He Buried the Bell Before Anyone Heard It | Tue 29 Dec 2026 18:00 | deadpan reversal (she ordered a bell, he gave her a hole) | scheduled (Metricool 490899122) |
