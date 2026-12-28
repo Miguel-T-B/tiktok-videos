@@ -119,7 +119,7 @@ At most 3 finished, unposted videos. If 3 are waiting, make nothing new; just sa
 10. He Buried the Building Site for a Year (preloading soft soil)
 11. (used, 105: tyres let down in the desert; the print gets longer, hardly wider)
 12. Why He Sank His Own Ship (semi-submersible heavy-lift ship)
-13. He Buried the Bell Before Anyone Heard It (pit casting)
+13. (used, 106: pit casting; packed earth holds the mould and slows the cooling. "Big Ben took 20 days to cool" was dropped: no good source, and the old Whitechapel foundry site now redirects to a casino, so never link it)
 14. Why She Built the Wall Without Cement (dry stone moves and drains)
 15. Why She Lit a Fire to Stop a Fire (firebreak burning; trained crews only, no how-to)
 
@@ -153,4 +153,5 @@ Older list:
 | Storm_Crane_103 | He Let the Crane Spin Loose in the Storm | Sat 26 Dec 2026 18:00 | dare / choice question | published https://www.youtube.com/shorts/sEtwJ3p2QXI |
 | Chicago_Lifted_City_501 | Why He Built Chicago's Sewers ABOVE the Street | Sun 27 Dec 2026 17:00 | odd decision with a date | published https://www.youtube.com/watch?v=xSiR2SYQ8_E |
 | Sunken_Boats_104 | Why She Sank Her Own Rowing Boats | Sun 27 Dec 2026 18:00 | mystery / disaster on screen | published https://www.youtube.com/shorts/9MSBfu0fdrY |
-| Soft_Tires_105 | She Flattened Her Own Tires in the Desert | Mon 28 Dec 2026 18:00 | shouted argument, mid-action | scheduled (Metricool 488866041) |
+| Soft_Tires_105 | She Flattened Her Own Tires in the Desert | Mon 28 Dec 2026 18:00 | shouted argument, mid-action | published https://www.youtube.com/shorts/b7btTLrM1rs |
+| Buried_Bell_106 | He Buried the Bell Before Anyone Heard It | Tue 29 Dec 2026 18:00 | deadpan reversal (she ordered a bell, he gave her a hole) | waiting |
