@@ -111,7 +111,7 @@ At most 3 finished, unposted videos. If 3 are waiting, make nothing new; just sa
 2. (used, 103: crane left spinning in the storm)
 3. (used, 102: strawberries instead of oranges, because the sources for overhead spraying are stronger)
 4. Why She Froze the Ground Before Digging (ground freezing for shafts and tunnels)
-5. He Drilled Holes in His Own Wall (weep holes let water pressure out)
+5. (used, 107: weep holes; a woman drills them and the neighbour's perfect wall falls)
 6. Why She Painted the Railway White (cooler rails, less buckling)
 7. He Cracked His New Floor on Purpose (control joints)
 8. Why She Burned the Wood Before Building (charred timber cladding)
@@ -154,4 +154,5 @@ Older list:
 | Chicago_Lifted_City_501 | Why He Built Chicago's Sewers ABOVE the Street | Sun 27 Dec 2026 17:00 | odd decision with a date | published https://www.youtube.com/watch?v=xSiR2SYQ8_E |
 | Sunken_Boats_104 | Why She Sank Her Own Rowing Boats | Sun 27 Dec 2026 18:00 | mystery / disaster on screen | published https://www.youtube.com/shorts/9MSBfu0fdrY |
 | Soft_Tires_105 | She Flattened Her Own Tires in the Desert | Mon 28 Dec 2026 18:00 | shouted argument, mid-action | published https://www.youtube.com/shorts/b7btTLrM1rs |
-| Buried_Bell_106 | He Buried the Bell Before Anyone Heard It | Tue 29 Dec 2026 18:00 | deadpan reversal (she ordered a bell, he gave her a hole) | scheduled (Metricool 490899122) |
+| Buried_Bell_106 | He Buried the Bell Before Anyone Heard It | Tue 29 Dec 2026 18:00 | deadpan reversal (she ordered a bell, he gave her a hole) | published https://www.youtube.com/shorts/vfNjuYySDYY |
+| Weep_Holes_107 | She Drilled Holes in Her Brand-New Wall | Wed 30 Dec 2026 18:00 | countdown ("this wall has six hours to live", then the camera moves to the perfect one) | scheduled (Metricool 492964995) |
