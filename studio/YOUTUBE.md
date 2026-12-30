@@ -97,6 +97,8 @@ Numbers from 501 up. Render in sections and join them, so that one failure does 
 - `youtubeData`: title (under 60 characters, no clickbait the video does not pay off), type `short` or `video`, privacy `public`, madeForKids false, isAiGeneratedContent false for plain cartoons (true if anything could pass as real footage), category EDUCATION, 5 to 8 tags. autoPublish true. `text` is the description with sources and 2 or 3 hashtags.
 - **TikTok is stopped since 23 Dec 2026 (Miguel's choice: only YouTube now).** Never schedule or publish TikTok posts.
 - **Metricool plan: FREE** = 20 published posts a calendar month, all networks together. Extra posts are accepted but silently not published. Before scheduling, count this month's published and pending (not draft) posts. December 2026 needs 9 (8 Shorts and 1 long video). At 20, do not schedule: keep the video and tell Miguel. Change this line when he says he has upgraded.
+- **LIMIT FOUND 30 Dec 2026: treat the free plan as 4 YouTube videos a month, not 20.** The 30 Dec post failed with: "Due to high demand, Metricool Free accounts can temporarily publish 4 YouTube videos a month. Wait until the usual limit is back, or move to Starter or Advanced to publish more." Eight had already gone out in December. createScheduledPost may still accept a post that will fail later, so always check that yesterday's post says PUBLISHED. Go back to 20 only when Metricool shows the limit is lifted or Miguel says he has upgraded.
+- **Open question for Miguel:** January 2027 has 5 Sundays, so with 4 posts the long videos alone do not fit and there is no room for Shorts. He decides: upgrade, or how to split the 4.
 - **Metricool account:** venecia32roblox2, brand 9194804, YouTube channel "shallistart". Claude was moved to it on 23 Dec 2026. The old account (brand 8981894, TikTok) is empty and retired: post from this one only.
 - **From 1 Jan 2027, while the plan is still free (Miguel chose this on 23 Dec; he will pay for Metricool if the channel grows and gives real results, so the weekly message should say plainly how it is doing):** daily does not fit. Keep one post for every Sunday long video left in the month and put Shorts on every second day. On the other nights make nothing.
 - Never make a second Metricool account to get round the limit.
@@ -115,7 +117,7 @@ At most 3 finished, unposted videos. If 3 are waiting, make nothing new; just sa
 6. Why She Painted the Railway White (cooler rails, less buckling)
 7. He Cracked His New Floor on Purpose (control joints)
 8. Why She Burned the Wood Before Building (charred timber cladding)
-9. Why He Put His House on Rubber (base isolation in earthquakes)
+9. (used, 108: a glass shop on rubber bearings next to a plate shop bolted to rock; the strong shop stands but everything inside breaks)
 10. He Buried the Building Site for a Year (preloading soft soil)
 11. (used, 105: tyres let down in the desert; the print gets longer, hardly wider)
 12. Why He Sank His Own Ship (semi-submersible heavy-lift ship)
@@ -155,4 +157,5 @@ Older list:
 | Sunken_Boats_104 | Why She Sank Her Own Rowing Boats | Sun 27 Dec 2026 18:00 | mystery / disaster on screen | published https://www.youtube.com/shorts/9MSBfu0fdrY |
 | Soft_Tires_105 | She Flattened Her Own Tires in the Desert | Mon 28 Dec 2026 18:00 | shouted argument, mid-action | published https://www.youtube.com/shorts/b7btTLrM1rs |
 | Buried_Bell_106 | He Buried the Bell Before Anyone Heard It | Tue 29 Dec 2026 18:00 | deadpan reversal (she ordered a bell, he gave her a hole) | published https://www.youtube.com/shorts/vfNjuYySDYY |
-| Weep_Holes_107 | She Drilled Holes in Her Brand-New Wall | Wed 30 Dec 2026 18:00 | countdown ("this wall has six hours to live", then the camera moves to the perfect one) | scheduled (Metricool 492964995) |
+| Weep_Holes_107 | She Drilled Holes in Her Brand-New Wall | Wed 30 Dec 2026 18:00 | countdown ("this wall has six hours to live", then the camera moves to the perfect one) | **waiting**: Metricool refused it on 30 Dec (4 YouTube videos a month limit, see Posting). Text and settings are in Metricool post 492964995 |
+| Rubber_Shop_108 | Why He Built His Glass Shop on Rubber | not scheduled | three plain facts that get worse (sells glass / earthquake country / on rubber) | **waiting** (made 30 Dec). Text and settings: post108.json |

@@ -1,0 +1,34 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "text": "His neighbor bolted her plate shop to solid rock. He put his glass shop on rubber. Then the ground jumped. Bolted or wobbly: where would you keep the plates?\n\nCharacters are fictional; the engineering is real. The drawings are simplified and the shaking is exaggerated. The 1994 hospital is the USC University Hospital in Los Angeles: 149 isolators, Northridge earthquake, and the USGS reports no damage to the building or its contents. The strong stiff shop is inspired by another hospital in the same quake: its structure held, but the inside was damaged. Rubber bearings do not suit every building: very tall towers and very soft ground are poor matches. Real ones are designed by engineers.\n\nSources:\nUS Geological Survey, Evaluating Earthquake Protection: https://pubs.usgs.gov/fs/2003/fs068-03/eval.html\nUS Geological Survey, base-isolated hospital in the 1994 earthquake: https://www.usgs.gov/publications/successful-performance-a-base-isolated-hospital-building-during-17-january-1994\nFEMA P-749, Earthquake-Resistant Design Concepts: https://www.wbdg.org/FFC/DHS/fema_p749_2022.pdf\nFEMA 577, strong hospital with damage inside: https://legacy.wbdg.org/FFC/DHS/fema577.pdf\nUS Nuclear Regulatory Commission, how the steel layers work: https://www.nrc.gov/docs/ml1133/ml113350018.pdf\nNew Zealand seismic isolation guideline (keep the gap clear): https://design.resilience.nz/assets/Documents/Umbm8hhW_2825_Seismic_Isolation_Guidelines_Digital-v2.pdf\nNZSEE 2012 paper, extra cost: http://db.nzsee.org.nz/2012/Paper093.pdf\n\nAnimated in our own 3D engine. Narration is a computer-generated voice.\n\n#engineering #earthquake #shorts",
+ "firstCommentText": "",
+ "media": [
+  "https://raw.githubusercontent.com/Miguel-T-B/tiktok-videos/main/videos/Rubber_Shop_108.mp4"
+ ],
+ "mediaAltText": [],
+ "providers": [
+  {
+   "network": "youtube"
+  }
+ ],
+ "shortener": false,
+ "videoCoverMilliseconds": 4100,
+ "youtubeData": {
+  "title": "Why He Built His Glass Shop on Rubber",
+  "type": "short",
+  "privacy": "public",
+  "tags": [
+   "earthquake",
+   "base isolation",
+   "engineering",
+   "how it works",
+   "buildings",
+   "rubber bearing",
+   "3d animation"
+  ],
+  "category": "EDUCATION",
+  "madeForKids": false,
+  "isAiGeneratedContent": false
+ }
+}
