@@ -114,7 +114,7 @@ At most 3 finished, unposted videos. If 3 are waiting, make nothing new; just sa
 3. (used, 102: strawberries instead of oranges, because the sources for overhead spraying are stronger)
 4. Why She Froze the Ground Before Digging (ground freezing for shafts and tunnels)
 5. (used, 107: weep holes; a woman drills them and the neighbour's perfect wall falls)
-6. Why She Painted the Railway White (cooler rails, less buckling)
+6. (used, 109: white rails; the brown track buckles in the heatwave, and dirt is the catch)
 7. He Cracked His New Floor on Purpose (control joints)
 8. Why She Burned the Wood Before Building (charred timber cladding)
 9. (used, 108: a glass shop on rubber bearings next to a plate shop bolted to rock; the strong shop stands but everything inside breaks)
@@ -159,3 +159,6 @@ Older list:
 | Buried_Bell_106 | He Buried the Bell Before Anyone Heard It | Tue 29 Dec 2026 18:00 | deadpan reversal (she ordered a bell, he gave her a hole) | published https://www.youtube.com/shorts/vfNjuYySDYY |
 | Weep_Holes_107 | She Drilled Holes in Her Brand-New Wall | Wed 30 Dec 2026 18:00 | countdown ("this wall has six hours to live", then the camera moves to the perfect one) | **waiting**: Metricool refused it on 30 Dec (4 YouTube videos a month limit, see Posting). Text and settings are in Metricool post 492964995 |
 | Rubber_Shop_108 | Why He Built His Glass Shop on Rubber | not scheduled | three plain facts that get worse (sells glass / earthquake country / on rubber) | **waiting** (made 30 Dec). Text and settings: post108.json |
+| White_Railway_109 | Why She Painted the Railway White | not scheduled | puzzle (two tracks, same steel, one will bend by tonight) | **waiting** (made 31 Dec). Text and settings: post109.json |
+
+**31 Dec 2026: the backlog is full (107, 108, 109).** January has 5 Sundays and the known limit is 4 YouTube videos a month, so Shorts are blocked until Miguel decides or the limit is lifted. Make nothing new until then.

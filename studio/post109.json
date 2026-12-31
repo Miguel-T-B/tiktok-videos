@@ -1,0 +1,34 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "text": "Two tracks, same steel, one heatwave. She painted hers white and her boss was horrified. Then the sun came out. Paint it every summer, or just make the trains go slow?\n\nCharacters are fictional; the engineering is real. The drawings are simplified and the bending is exaggerated. \"Twenty degrees hotter\" and \"five to ten degrees cooler\" are Network Rail's figures in Celsius (up to 36°F, and 9 to 18°F). The two-foot kick is from US research, which gives about 12 to 28 inches for straight track. Real welded rails are also stretched when they are laid, so most cope with normal summers. The Swiss result comes from a small 2019 test, and a US test of a special coating found that small amounts of dirt made little difference. Railways are dangerous: never go on the tracks.\n\nSources:\nNetwork Rail, why rails are painted white: https://www.networkrail.co.uk/stories/why-does-network-rail-paint-rails-white-for-the-summer/\nNetwork Rail, buckled rail: https://www.networkrail.co.uk/running-the-railway/looking-after-the-railway/delays-explained/buckled-rail/\nUS DOT Volpe Center, track buckling research: https://www.volpe.dot.gov/infrastructure-systems-and-technology/structures-and-dynamics/track-buckling-research\nUS Federal Railroad Administration, coating tests: https://railroads.dot.gov/elibrary/low-solar-absorption-coating-reducing-rail-temperature-and-preventing-buckling\nSRF (Swiss public broadcaster), the SBB test and dirt: https://www.srf.ch/news/schweiz/test-der-sbb-was-die-weissen-schienen-bringen\nThe Autopian, why only the sides: https://www.theautopian.com/how-painting-train-rails-helps-keep-them-straight/\n\nAnimated in our own 3D engine. Narration is a computer-generated voice.\n\n#engineering #trains #shorts",
+ "firstCommentText": "",
+ "media": [
+  "https://raw.githubusercontent.com/Miguel-T-B/tiktok-videos/main/videos/White_Railway_109.mp4"
+ ],
+ "mediaAltText": [],
+ "providers": [
+  {
+   "network": "youtube"
+  }
+ ],
+ "shortener": false,
+ "videoCoverMilliseconds": 6200,
+ "youtubeData": {
+  "title": "Why She Painted the Railway White",
+  "type": "short",
+  "privacy": "public",
+  "tags": [
+   "railway",
+   "trains",
+   "engineering",
+   "how it works",
+   "heatwave",
+   "rail buckling",
+   "3d animation"
+  ],
+  "category": "EDUCATION",
+  "madeForKids": false,
+  "isAiGeneratedContent": false
+ }
+}
