@@ -31,6 +31,31 @@ Reading: the niche is alive and growing, not fading. "Why" + everyday or famous 
 ## Results
 - **26 Dec 2026:** 2 Shorts out (24 and 25 Dec), 0 subscribers. Metricool shows no per-video views or watch time yet (channel connected 23 Dec), so there is no best opening or topic to report. Do not guess one. Next check: Sat 2 Jan.
 
+- **2 Jan 2027 (7 videos out, 24 to 29 Dec):** the six Shorts have 1.2K to 1.6K views each, about 7,900 together; the Chicago long video has **1 view** after 6 days. 0 subscribers (1 gained, 1 lost). Metricool still shows no per-video numbers or watch time, only daily totals (8,260 views from 24 to 30 Dec), so the numbers per video come from the public pages.
+
+| Short | Views | Likes | Likes per 100 views | Opening |
+|---|---|---|---|---|
+| 106 Buried bell | 1.6K | 28 | 1.8 | deadpan reversal |
+| 104 Sunken boats | 1.3K | 25 | 1.9 | mystery on screen |
+| 102 Strawberries | 1.3K | 21 | 1.6 | flat claim |
+| 103 Storm crane | 1.2K | 21 | 1.8 | dare / choice |
+| 101 Pisa | 1.3K | 19 | 1.5 | odd decision |
+| 105 Soft tires | 1.2K | 17 | 1.4 | shouted argument |
+
+Reading: every Short stops at about the same place, which looks like YouTube's first test audience and no second push. The differences are small, so this is a lean, not proof: a strange thing already done to an everyday object, told calmly (bell, boats), beats a shouted argument and a famous building. YouTube shows a new channel's long video to almost nobody: give each one a real thumbnail picture, a title people could search for, and a topic close to a Short that did well. At 1 view a week the watch-hours route is not open yet; Shorts must bring the first viewers.
+
+**Trend check 2 Jan 2027 (free web searches only: vidIQ has 3 credits until 19 Jan).**
+| Reference | Result | What to learn |
+|---|---|---|
+| How a Double Decker actually works (codebruh, 300K subs, 1:43) | 7.5M in 7 days | Will it tip over? One worry about an everyday object |
+| How You Invented Striped Toothpaste (Hidden Mechanic) | 12M in 7 days | "You" are the inventor, and the wrong tries come first |
+| How Does a Piano Work? (One Gold Part) | 3.1M | One coloured part to follow through the whole machine |
+| Turning the Great Pyramid Into a Ball Drop (Zack D. Films) | 7.4M in one day | A famous object in an absurd situation, tied to the date |
+| Engineering Shorts as a group (Veedio, 29 Dec) | median 409K views a day, 82 s long, 38 % under a week old | Strong, and longer than our 50 s |
+| 3D "how it works" shorts (ShortFast, 30 Dec) | rising | So is 3D made with Claude: more copies are coming |
+
+Reading: the niche is growing, not fading, but it is filling up fast. What is ours: two people who disagree, and a running joke (the penguin in v502). To test: 75 to 90 s Shorts, and "you" as the inventor.
+
 Learn the pattern (hook, pace, payoff). Never copy a video, script, title, shot list or character, and never download or re-upload anyone's clips.
 
 ## Rules that keep the channel eligible to earn
@@ -98,7 +123,7 @@ Numbers from 501 up. Render in sections and join them, so that one failure does 
 - **TikTok is stopped since 23 Dec 2026 (Miguel's choice: only YouTube now).** Never schedule or publish TikTok posts.
 - **Metricool plan: FREE** = 20 published posts a calendar month, all networks together. Extra posts are accepted but silently not published. Before scheduling, count this month's published and pending (not draft) posts. December 2026 needs 9 (8 Shorts and 1 long video). At 20, do not schedule: keep the video and tell Miguel. Change this line when he says he has upgraded.
 - **LIMIT FOUND 30 Dec 2026: treat the free plan as 4 YouTube videos a month, not 20.** The 30 Dec post failed with: "Due to high demand, Metricool Free accounts can temporarily publish 4 YouTube videos a month. Wait until the usual limit is back, or move to Starter or Advanced to publish more." Eight had already gone out in December. createScheduledPost may still accept a post that will fail later, so always check that yesterday's post says PUBLISHED. Go back to 20 only when Metricool shows the limit is lifted or Miguel says he has upgraded.
-- **Open question for Miguel:** January 2027 has 5 Sundays, so with 4 posts the long videos alone do not fit and there is no room for Shorts. He decides: upgrade, or how to split the 4.
+- **Open question for Miguel (asked again 2 Jan 2027):** the 3 Jan long video uses 1 of January's 4 posts. Suggested: give the other 3 to the waiting Shorts (107, 108, 109), because Shorts get about 1,300 views each and the first long video got 1. Or he upgrades. Until he answers, the Sunday long video keeps its slot and the Shorts wait.
 - **Metricool account:** venecia32roblox2, brand 9194804, YouTube channel "shallistart". Claude was moved to it on 23 Dec 2026. The old account (brand 8981894, TikTok) is empty and retired: post from this one only.
 - **From 1 Jan 2027, while the plan is still free (Miguel chose this on 23 Dec; he will pay for Metricool if the channel grows and gives real results, so the weekly message should say plainly how it is doing):** daily does not fit. Keep one post for every Sunday long video left in the month and put Shorts on every second day. On the other nights make nothing.
 - Never make a second Metricool account to get round the limit.
@@ -112,7 +137,7 @@ At most 3 finished, unposted videos. If 3 are waiting, make nothing new; just sa
 1. (used, 104: sunk in the lake, not filled on land, because WoodenBoat warns against more than a few inches of water in a hull ashore)
 2. (used, 103: crane left spinning in the storm)
 3. (used, 102: strawberries instead of oranges, because the sources for overhead spraying are stronger)
-4. Why She Froze the Ground Before Digging (ground freezing for shafts and tunnels)
+4. (used, long 502: Boston froze the ground under a railway)
 5. (used, 107: weep holes; a woman drills them and the neighbour's perfect wall falls)
 6. (used, 109: white rails; the brown track buckles in the heatwave, and dirt is the catch)
 7. He Cracked His New Floor on Purpose (control joints)
@@ -133,6 +158,14 @@ Added 26 Dec 2026 from the trend check (unchecked):
 20. She Made the Lighthouse Stairs Hollow (tapered, interlocked stone towers)
 21. Why He Hung the Bell With a Crack Still in It (turned so the hammer hits another spot)
 22. Why the Bridge Dives Into the Sea (bridge to tunnel, so ships can pass)
+
+Added 2 Jan 2027 (unchecked):
+23. He Poured Sand Under His Own Train (sand on the rail for grip)
+24. Why She Filled the Empty Ship With Water (ballast: an empty ship is too light to be safe)
+25. Why the Anchor Chain Is Left Lying Loose (the weight of the chain on the seabed does the holding)
+26. Why He Built the Bridge With a Gap in It (expansion joints; the perfect bridge next door pushes itself apart)
+27. Why She Hung the Piano's Strings Too Tight (the iron frame that stops a piano folding up)
+28. You Have to Stop a Bus From Tipping Over ("you" as the inventor; weight hidden at the bottom). Crowded this week: wait a month
 
 Older list:
 - Why some bridges have a gap you can see through
@@ -160,5 +193,6 @@ Older list:
 | Weep_Holes_107 | She Drilled Holes in Her Brand-New Wall | Wed 30 Dec 2026 18:00 | countdown ("this wall has six hours to live", then the camera moves to the perfect one) | **waiting**: Metricool refused it on 30 Dec (4 YouTube videos a month limit, see Posting). Text and settings are in Metricool post 492964995 |
 | Rubber_Shop_108 | Why He Built His Glass Shop on Rubber | not scheduled | three plain facts that get worse (sells glass / earthquake country / on rubber) | **waiting** (made 30 Dec). Text and settings: post108.json |
 | White_Railway_109 | Why She Painted the Railway White | not scheduled | puzzle (two tracks, same steel, one will bend by tonight) | **waiting** (made 31 Dec). Text and settings: post109.json |
+| Boston_Frozen_Railway_502 | Why Boston Froze the Ground Under 400 Trains | Sun 3 Jan 2027 17:00 | place + impossible claim, in summer | made 2 Jan, being scheduled. Text and settings: post502.json |
 
 **31 Dec 2026: the backlog is full (107, 108, 109).** January has 5 Sundays and the known limit is 4 YouTube videos a month, so Shorts are blocked until Miguel decides or the limit is lifted. Make nothing new until then.

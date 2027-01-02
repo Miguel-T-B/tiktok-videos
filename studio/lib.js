@@ -23,4 +23,4 @@ function astro(X,Y,h,col,p={}){const u=h/100,cr=p.crouch||0;x.save();x.translate
  for(const s of[-1,1]){const a=ar+(p.swing||0)*s;limb(s*14,hy-22,s*(25),hy-20-a*8,s*(27),hy-8-a*34,10,'#f3f4f7')}
  x.fillStyle=INK;x.beginPath();x.roundRect(-18.5,hy-31,37,36,12);x.fill();x.fillStyle='#f3f4f7';x.beginPath();x.roundRect(-16,hy-28.5,32,31,10);x.fill();x.fillStyle=col;x.beginPath();x.roundRect(-9,hy-17,18,11,3);x.fill();
  x.fillStyle=INK;x.beginPath();x.arc(0,hy-45,23.5,0,7);x.fill();x.fillStyle='#f3f4f7';x.beginPath();x.arc(0,hy-45,21,0,7);x.fill();x.fillStyle='#14203c';x.beginPath();x.roundRect(-15.5,hy-56,31,21,10);x.fill();x.fillStyle=col;x.globalAlpha*=.9;x.beginPath();x.ellipse(-6,hy-50,5,2.6,-.5,0,7);x.fill();x.restore()}
-window.frame=T=>{x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;draw(T);return c.toDataURL('image/jpeg',.93).slice(23)};
+window.frame=T=>{window.LOADED=1;if(typeof rbClean=='function')rbClean();x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;draw(T);return c.toDataURL('image/jpeg',.93).slice(23)};
