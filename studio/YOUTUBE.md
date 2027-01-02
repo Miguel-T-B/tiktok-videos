@@ -193,6 +193,6 @@ Older list:
 | Weep_Holes_107 | She Drilled Holes in Her Brand-New Wall | Wed 30 Dec 2026 18:00 | countdown ("this wall has six hours to live", then the camera moves to the perfect one) | **waiting**: Metricool refused it on 30 Dec (4 YouTube videos a month limit, see Posting). Text and settings are in Metricool post 492964995 |
 | Rubber_Shop_108 | Why He Built His Glass Shop on Rubber | not scheduled | three plain facts that get worse (sells glass / earthquake country / on rubber) | **waiting** (made 30 Dec). Text and settings: post108.json |
 | White_Railway_109 | Why She Painted the Railway White | not scheduled | puzzle (two tracks, same steel, one will bend by tonight) | **waiting** (made 31 Dec). Text and settings: post109.json |
-| Boston_Frozen_Railway_502 | Why Boston Froze the Ground Under 400 Trains | Sun 3 Jan 2027 17:00 | place + impossible claim, in summer | made 2 Jan, being scheduled. Text and settings: post502.json |
+| Boston_Frozen_Railway_502 | Why Boston Froze the Ground Under 400 Trains | Sun 3 Jan 2027 17:00 | place + impossible claim, in summer | scheduled (Metricool post 499240391, with its own thumbnail picture). If Metricool refuses it, text and settings are in post502.json |
 
 **31 Dec 2026: the backlog is full (107, 108, 109).** January has 5 Sundays and the known limit is 4 YouTube videos a month, so Shorts are blocked until Miguel decides or the limit is lifted. Make nothing new until then.
